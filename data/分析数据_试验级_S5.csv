@@ -1,0 +1,687 @@
+﻿index_pmid,cohort,journal,index_date,n_eligible,first_day,censored
+30620370,2019,JAMA,2019-01-08,0,,365
+30620371,2019,JAMA,2019-01-08,0,,365
+30635141,2019,"Lancet (London, England)",2019-01-08,2,168,0
+30625052,2019,The New England journal of medicine,2019-01-09,3,53,0
+30625070,2019,The New England journal of medicine,2019-01-09,0,,365
+30644982,2019,JAMA,2019-01-15,0,,365
+30644983,2019,JAMA,2019-01-15,0,,365
+30650322,2019,The New England journal of medicine,2019-01-16,0,,365
+30650326,2019,The New England journal of medicine,2019-01-16,0,,365
+30667502,2019,JAMA,2019-01-22,0,,365
+30673543,2019,The New England journal of medicine,2019-01-23,0,,365
+30673547,2019,The New England journal of medicine,2019-01-23,0,,365
+30674451,2019,BMJ (Clinical research ed.),2019-01-23,0,,365
+30696573,2019,"Lancet (London, England)",2019-01-26,0,,365
+30694322,2019,JAMA,2019-01-29,1,120,0
+30699054,2019,The New England journal of medicine,2019-01-30,1,365,0
+30699314,2019,The New England journal of medicine,2019-01-30,1,296,0
+30699315,2019,The New England journal of medicine,2019-01-30,0,,365
+30700408,2019,BMJ (Clinical research ed.),2019-01-30,0,,365
+30712901,2019,"Lancet (London, England)",2019-02-02,0,,365
+30721294,2019,JAMA,2019-02-05,0,,365
+30721296,2019,JAMA,2019-02-05,1,318,0
+30726689,2019,The New England journal of medicine,2019-02-06,2,289,0
+30726692,2019,The New England journal of medicine,2019-02-06,2,289,0
+30726693,2019,The New England journal of medicine,2019-02-06,0,,365
+30738649,2019,"Lancet (London, England)",2019-02-06,0,,365
+30733197,2019,BMJ (Clinical research ed.),2019-02-07,1,314,0
+30739745,2019,"Lancet (London, England)",2019-02-07,0,,365
+30739747,2019,"Lancet (London, England)",2019-02-07,2,286,0
+30747964,2019,JAMA,2019-02-12,0,,365
+30755451,2019,BMJ (Clinical research ed.),2019-02-12,1,162,0
+30763195,2019,The New England journal of medicine,2019-02-13,1,334,0
+30763142,2019,The New England journal of medicine,2019-02-14,3,144,0
+30782342,2019,"Lancet (London, England)",2019-02-14,0,,365
+30782343,2019,"Lancet (London, England)",2019-02-14,0,,365
+30779529,2019,The New England journal of medicine,2019-02-16,12,58,0
+30779531,2019,The New England journal of medicine,2019-02-16,15,58,0
+30772908,2019,JAMA,2019-02-17,1,212,0
+30776290,2019,JAMA,2019-02-18,1,135,0
+30776295,2019,JAMA,2019-02-18,0,,365
+30779528,2019,The New England journal of medicine,2019-02-18,0,,365
+30779530,2019,The New England journal of medicine,2019-02-18,1,211,0
+30792007,2019,"Lancet (London, England)",2019-02-18,0,,365
+30778597,2019,JAMA,2019-02-19,0,,365
+30786186,2019,The New England journal of medicine,2019-02-20,5,106,0
+30786187,2019,The New England journal of medicine,2019-02-20,0,,365
+30786196,2019,The New England journal of medicine,2019-02-20,0,,365
+30786997,2019,BMJ (Clinical research ed.),2019-02-20,0,,365
+30799062,2019,"Lancet (London, England)",2019-02-21,0,,365
+30794314,2019,JAMA,2019-02-22,0,,365
+30808512,2019,"Lancet (London, England)",2019-02-23,0,,365
+30806695,2019,JAMA,2019-02-26,0,,365
+30811909,2019,The New England journal of medicine,2019-02-27,3,280,0
+30827782,2019,"Lancet (London, England)",2019-02-28,0,,365
+30827784,2019,"Lancet (London, England)",2019-02-28,0,,365
+30835307,2019,JAMA,2019-03-05,0,,365
+30835308,2019,JAMA,2019-03-05,0,,365
+30835309,2019,JAMA,2019-03-05,0,,365
+30850112,2019,"Lancet (London, England)",2019-03-05,0,,365
+30851879,2019,"Lancet (London, England)",2019-03-06,1,92,0
+30855740,2019,The New England journal of medicine,2019-03-06,0,,365
+30855743,2019,The New England journal of medicine,2019-03-06,0,,365
+30853151,2019,"Lancet (London, England)",2019-03-07,0,,365
+30857647,2019,"Lancet (London, England)",2019-03-08,0,,365
+30860055,2019,"Lancet (London, England)",2019-03-09,1,160,0
+30862377,2019,"Lancet (London, England)",2019-03-09,1,340,0
+30865791,2019,The New England journal of medicine,2019-03-13,0,,365
+30865794,2019,The New England journal of medicine,2019-03-13,0,,365
+30865795,2019,The New England journal of medicine,2019-03-13,0,,365
+30865796,2019,The New England journal of medicine,2019-03-13,0,,365
+30878222,2019,"Lancet (London, England)",2019-03-14,0,,365
+30878226,2019,"Lancet (London, England)",2019-03-14,0,,365
+30874754,2019,JAMA,2019-03-15,1,363,0
+30874766,2019,JAMA,2019-03-15,3,159,0
+30883053,2019,The New England journal of medicine,2019-03-16,11,34,0
+30883058,2019,The New England journal of medicine,2019-03-16,10,34,0
+30883047,2019,The New England journal of medicine,2019-03-17,0,,365
+30883052,2019,The New England journal of medicine,2019-03-17,0,,365
+30883055,2019,The New England journal of medicine,2019-03-17,26,82,0
+30883056,2019,The New England journal of medicine,2019-03-17,3,246,0
+30883050,2019,The New England journal of medicine,2019-03-18,0,,365
+30883054,2019,The New England journal of medicine,2019-03-18,0,,365
+30883057,2019,The New England journal of medicine,2019-03-18,1,196,0
+30888743,2019,The New England journal of medicine,2019-03-19,3,224,0
+30893542,2019,The New England journal of medicine,2019-03-20,0,,365
+30910320,2019,"Lancet (London, England)",2019-03-22,1,75,0
+30910321,2019,"Lancet (London, England)",2019-03-22,1,364,0
+30903796,2019,JAMA,2019-03-23,2,201,0
+30907987,2019,The New England journal of medicine,2019-03-23,2,94,0
+30912836,2019,JAMA,2019-03-26,2,341,0
+30912838,2019,JAMA,2019-03-26,1,164,0
+30929895,2019,"Lancet (London, England)",2019-03-28,0,,365
+30948284,2019,"Lancet (London, England)",2019-04-01,0,,365
+30948286,2019,"Lancet (London, England)",2019-04-01,0,,365
+30943337,2019,The New England journal of medicine,2019-04-03,0,,365
+30955977,2019,"Lancet (London, England)",2019-04-04,16,119,0
+30964526,2019,JAMA,2019-04-09,1,335,0
+30964527,2019,JAMA,2019-04-09,0,,365
+30970186,2019,The New England journal of medicine,2019-04-10,0,,365
+30982686,2019,"Lancet (London, England)",2019-04-11,4,105,0
+30982687,2019,"Lancet (London, England)",2019-04-11,2,263,0
+30990260,2019,The New England journal of medicine,2019-04-14,11,43,0
+30995972,2019,"Lancet (London, England)",2019-04-14,0,,365
+30990549,2019,JAMA,2019-04-16,0,,365
+30990550,2019,JAMA,2019-04-16,0,,365
+31005385,2019,"Lancet (London, England)",2019-04-17,1,324,0
+31005386,2019,"Lancet (London, England)",2019-04-17,1,324,0
+31006575,2019,"Lancet (London, England)",2019-04-18,0,,365
+31012933,2019,JAMA,2019-04-23,0,,365
+31030981,2019,"Lancet (London, England)",2019-04-25,2,190,0
+31030986,2019,"Lancet (London, England)",2019-04-25,0,,365
+31036337,2019,"Lancet (London, England)",2019-04-26,0,,365
+31036336,2019,"Lancet (London, England)",2019-04-27,0,,365
+31034184,2019,The New England journal of medicine,2019-04-28,0,,365
+31037289,2019,JAMA,2019-04-29,1,206,0
+31056291,2019,"Lancet (London, England)",2019-05-02,0,,365
+31050279,2019,The New England journal of medicine,2019-05-03,0,,365
+31058986,2019,JAMA,2019-05-06,0,,365
+31059641,2019,The New England journal of medicine,2019-05-06,0,,365
+31063573,2019,JAMA,2019-05-07,1,283,0
+31063574,2019,JAMA,2019-05-07,0,,365
+31063575,2019,JAMA,2019-05-07,0,,365
+31067369,2019,The New England journal of medicine,2019-05-08,1,14,0
+31067371,2019,The New England journal of medicine,2019-05-08,2,169,0
+31079938,2019,"Lancet (London, England)",2019-05-09,9,168,0
+31075187,2019,The New England journal of medicine,2019-05-10,0,,365
+31097213,2019,"Lancet (London, England)",2019-05-13,0,,365
+31087021,2019,JAMA,2019-05-14,0,,365
+31091372,2019,The New England journal of medicine,2019-05-15,3,255,0
+31091374,2019,The New England journal of medicine,2019-05-15,5,112,0
+31104832,2019,"Lancet (London, England)",2019-05-16,0,,365
+31104833,2019,"Lancet (London, England)",2019-05-16,0,,365
+31104069,2019,JAMA,2019-05-19,2,109,0
+31112380,2019,The New England journal of medicine,2019-05-19,0,,365
+31112383,2019,The New England journal of medicine,2019-05-19,5,45,0
+31112384,2019,The New England journal of medicine,2019-05-19,0,,365
+31112386,2019,The New England journal of medicine,2019-05-19,1,116,0
+31112379,2019,The New England journal of medicine,2019-05-20,1,317,0
+31112385,2019,The New England journal of medicine,2019-05-20,0,,365
+31116919,2019,The New England journal of medicine,2019-05-22,0,,365
+31128924,2019,"Lancet (London, England)",2019-05-22,1,77,0
+31128926,2019,"Lancet (London, England)",2019-05-22,0,,365
+31130260,2019,"Lancet (London, England)",2019-05-23,2,231,0
+31335316,2019,BMJ (Clinical research ed.),2019-05-23,0,,365
+31133406,2019,"Lancet (London, England)",2019-05-24,0,,365
+31135850,2019,JAMA,2019-05-28,1,287,0
+31141632,2019,The New England journal of medicine,2019-05-29,3,125,0
+31150573,2019,The New England journal of medicine,2019-05-31,1,341,0
+31150574,2019,The New England journal of medicine,2019-05-31,3,154,0
+31157963,2019,The New England journal of medicine,2019-06-02,1,244,0
+31157964,2019,The New England journal of medicine,2019-06-02,4,121,0
+31157366,2019,JAMA,2019-06-03,1,241,0
+31171419,2019,"Lancet (London, England)",2019-06-03,1,120,0
+31162568,2019,JAMA,2019-06-04,0,,365
+31162569,2019,JAMA,2019-06-04,0,,365
+31171523,2019,BMJ (Clinical research ed.),2019-06-06,0,,365
+31178152,2019,"Lancet (London, England)",2019-06-06,3,209,0
+31173679,2019,The New England journal of medicine,2019-06-07,1,362,0
+31186120,2019,"Lancet (London, England)",2019-06-08,4,124,0
+31180194,2019,The New England journal of medicine,2019-06-09,0,,365
+31189511,2019,"Lancet (London, England)",2019-06-09,17,80,0
+31184740,2019,JAMA,2019-06-11,1,260,0
+31185157,2019,The New England journal of medicine,2019-06-11,17,78,0
+31189035,2019,The New England journal of medicine,2019-06-12,0,,365
+31204114,2019,"Lancet (London, England)",2019-06-13,3,202,0
+31204115,2019,"Lancet (London, England)",2019-06-13,2,262,0
+31199090,2019,The New England journal of medicine,2019-06-14,1,340,0
+31227373,2019,"Lancet (London, England)",2019-06-18,1,315,0
+31227374,2019,"Lancet (London, England)",2019-06-18,0,,365
+31216398,2019,The New England journal of medicine,2019-06-19,0,,365
+31229240,2019,"Lancet (London, England)",2019-06-19,1,320,0
+31237644,2019,JAMA,2019-06-25,13,132,0
+31237645,2019,JAMA,2019-06-25,11,132,0
+31265100,2019,JAMA,2019-07-02,0,,365
+31269364,2019,The New England journal of medicine,2019-07-03,1,273,0
+31280967,2019,"Lancet (London, England)",2019-07-04,3,158,0
+31259488,2019,The New England journal of medicine,2019-07-07,0,,365
+31287522,2019,JAMA,2019-07-09,1,335,0
+31287523,2019,JAMA,2019-07-09,1,114,0
+31291514,2019,The New England journal of medicine,2019-07-10,1,362,0
+31291515,2019,The New England journal of medicine,2019-07-10,0,,365
+31291516,2019,The New England journal of medicine,2019-07-10,2,198,0
+31311674,2019,"Lancet (London, England)",2019-07-13,2,195,0
+31310297,2019,JAMA,2019-07-16,0,,365
+31310299,2019,JAMA,2019-07-16,1,153,0
+31314965,2019,The New England journal of medicine,2019-07-17,0,,365
+31314966,2019,The New England journal of medicine,2019-07-17,0,,365
+31314967,2019,The New England journal of medicine,2019-07-17,0,,365
+31326135,2019,"Lancet (London, England)",2019-07-17,0,,365
+31327563,2019,"Lancet (London, England)",2019-07-18,1,327,0
+31334793,2019,JAMA,2019-07-23,3,170,0
+31334795,2019,JAMA,2019-07-23,1,177,0
+31339676,2019,The New England journal of medicine,2019-07-24,0,,365
+31339677,2019,The New England journal of medicine,2019-07-24,0,,365
+31340089,2019,The New England journal of medicine,2019-07-24,2,161,0
+31340116,2019,The New England journal of medicine,2019-07-24,2,161,0
+31365799,2019,The New England journal of medicine,2019-07-31,0,,365
+31365800,2019,The New England journal of medicine,2019-07-31,0,,365
+31365801,2019,The New England journal of medicine,2019-07-31,2,206,0
+31378394,2019,"Lancet (London, England)",2019-08-01,0,,365
+31378395,2019,"Lancet (London, England)",2019-08-01,0,,365
+31390500,2019,The New England journal of medicine,2019-08-07,1,293,0
+31402112,2019,"Lancet (London, England)",2019-08-08,1,298,0
+31402114,2019,"Lancet (London, England)",2019-08-08,1,238,0
+31427046,2019,"Lancet (London, England)",2019-08-16,4,269,0
+31429896,2019,JAMA,2019-08-20,0,,365
+31433919,2019,The New England journal of medicine,2019-08-21,1,131,0
+31451207,2019,"Lancet (London, England)",2019-08-23,0,,365
+31448738,2019,"Lancet (London, England)",2019-08-24,0,,365
+31454045,2019,JAMA,2019-08-27,0,,365
+31454046,2019,JAMA,2019-08-27,0,,365
+31472930,2019,"Lancet (London, England)",2019-08-28,0,,365
+31475794,2019,The New England journal of medicine,2019-09-01,5,151,0
+31475795,2019,The New England journal of medicine,2019-09-01,17,79,0
+31475798,2019,The New England journal of medicine,2019-09-01,3,208,0
+31475799,2019,The New England journal of medicine,2019-09-01,7,208,0
+31475296,2019,JAMA,2019-09-02,2,210,0
+31475793,2019,The New England journal of medicine,2019-09-02,3,92,0
+31488369,2019,"Lancet (London, England)",2019-09-02,0,,365
+31488372,2019,"Lancet (London, England)",2019-09-02,0,,365
+31479137,2019,JAMA,2019-09-03,7,192,0
+31479209,2019,The New England journal of medicine,2019-09-03,3,213,0
+31492505,2019,"Lancet (London, England)",2019-09-03,26,30,0
+31483961,2019,The New England journal of medicine,2019-09-04,0,,365
+31483963,2019,The New England journal of medicine,2019-09-04,0,,365
+31495497,2019,"Lancet (London, England)",2019-09-05,1,249,0
+31500849,2019,"Lancet (London, England)",2019-09-06,4,206,0
+31503307,2019,JAMA,2019-09-10,0,,365
+31503309,2019,JAMA,2019-09-10,0,,365
+31509674,2019,The New England journal of medicine,2019-09-11,0,,365
+31522843,2019,"Lancet (London, England)",2019-09-12,0,,365
+31522845,2019,"Lancet (London, England)",2019-09-12,0,,365
+31522846,2019,"Lancet (London, England)",2019-09-12,0,,365
+31522849,2019,"Lancet (London, England)",2019-09-12,0,,365
+31533906,2019,"Lancet (London, England)",2019-09-15,1,285,0
+31529007,2019,JAMA,2019-09-17,0,,365
+31529008,2019,JAMA,2019-09-17,0,,365
+31532959,2019,The New England journal of medicine,2019-09-18,0,,365
+31532960,2019,The New England journal of medicine,2019-09-18,0,,365
+31533934,2019,BMJ (Clinical research ed.),2019-09-18,0,,365
+31542292,2019,"Lancet (London, England)",2019-09-18,0,,365
+31535829,2019,The New England journal of medicine,2019-09-19,8,132,0
+31536101,2019,JAMA,2019-09-19,4,167,0
+31543428,2019,"Lancet (London, England)",2019-09-19,1,253,0
+31553833,2019,The New England journal of medicine,2019-09-25,6,110,0
+31553834,2019,The New England journal of medicine,2019-09-25,2,110,0
+31553835,2019,The New England journal of medicine,2019-09-25,1,204,0
+31556978,2019,The New England journal of medicine,2019-09-26,20,56,0
+31557429,2019,The New England journal of medicine,2019-09-26,2,169,0
+31560372,2019,JAMA,2019-09-27,1,336,0
+31570258,2019,"Lancet (London, England)",2019-09-27,3,127,0
+31562799,2019,The New England journal of medicine,2019-09-28,8,150,0
+31562800,2019,The New England journal of medicine,2019-09-28,8,150,0
+31566307,2019,The New England journal of medicine,2019-09-29,1,264,0
+31566309,2019,The New England journal of medicine,2019-09-30,0,,365
+31566937,2019,The New England journal of medicine,2019-09-30,0,,365
+31582314,2019,"Lancet (London, England)",2019-09-30,0,,365
+31573637,2019,JAMA,2019-10-01,0,,365
+31577035,2019,JAMA,2019-10-02,1,217,0
+31577036,2019,JAMA,2019-10-02,1,264,0
+31577396,2019,The New England journal of medicine,2019-10-02,3,226,0
+31577874,2019,The New England journal of medicine,2019-10-02,0,,365
+31577875,2019,The New England journal of medicine,2019-10-02,1,176,0
+31577876,2019,The New England journal of medicine,2019-10-02,0,,365
+31585944,2019,BMJ (Clinical research ed.),2019-10-04,0,,365
+31590988,2019,"Lancet (London, England)",2019-10-04,6,266,0
+31590989,2019,"Lancet (London, England)",2019-10-04,0,,365
+31597020,2019,The New England journal of medicine,2019-10-04,0,,365
+31593271,2019,JAMA,2019-10-08,1,143,0
+31593273,2019,JAMA,2019-10-08,0,,365
+31613432,2019,The New England journal of medicine,2019-10-14,2,207,0
+31623894,2019,"Lancet (London, England)",2019-10-14,3,175,0
+31615781,2019,BMJ (Clinical research ed.),2019-10-15,1,354,0
+31618539,2019,The New England journal of medicine,2019-10-16,0,,365
+31618560,2019,The New England journal of medicine,2019-10-16,0,,365
+31619437,2019,BMJ (Clinical research ed.),2019-10-16,0,,365
+31633896,2019,The New England journal of medicine,2019-10-20,1,170,0
+31645286,2019,"Lancet (London, England)",2019-10-20,0,,365
+31645288,2019,"Lancet (London, England)",2019-10-20,1,314,0
+31634905,2019,JAMA,2019-10-21,0,,365
+31638680,2019,JAMA,2019-10-22,1,140,0
+31638682,2019,JAMA,2019-10-22,2,197,0
+31665578,2019,The New England journal of medicine,2019-10-30,0,,365
+31679946,2019,"Lancet (London, England)",2019-10-31,2,223,0
+31697873,2019,The New England journal of medicine,2019-10-31,2,223,0
+31679945,2019,"Lancet (London, England)",2019-11-01,3,211,0
+31688884,2019,JAMA,2019-11-05,1,331,0
+31690561,2019,BMJ (Clinical research ed.),2019-11-05,0,,365
+31693803,2019,The New England journal of medicine,2019-11-06,0,,365
+31693806,2019,The New England journal of medicine,2019-11-06,0,,365
+31694810,2019,BMJ (Clinical research ed.),2019-11-06,0,,365
+31702883,2019,The New England journal of medicine,2019-11-08,0,,365
+31703120,2019,JAMA,2019-11-08,0,,365
+31727409,2019,"Lancet (London, England)",2019-11-11,0,,365
+31727410,2019,"Lancet (London, England)",2019-11-11,0,,365
+31714986,2019,JAMA,2019-11-12,6,171,0
+31732180,2019,"Lancet (London, England)",2019-11-12,2,50,0
+31722150,2019,The New England journal of medicine,2019-11-13,0,,365
+31722152,2019,The New England journal of medicine,2019-11-13,1,353,0
+31722153,2019,The New England journal of medicine,2019-11-13,1,338,0
+31735560,2019,"Lancet (London, England)",2019-11-14,1,205,0
+31733140,2019,The New England journal of medicine,2019-11-16,8,89,0
+31733180,2019,The New England journal of medicine,2019-11-16,1,223,0
+31733181,2019,The New England journal of medicine,2019-11-16,5,232,0
+31738483,2019,The New England journal of medicine,2019-11-18,1,358,0
+31742629,2019,JAMA,2019-11-19,1,344,0
+31742630,2019,JAMA,2019-11-19,4,111,0
+31742631,2019,JAMA,2019-11-19,2,121,0
+31748208,2019,BMJ (Clinical research ed.),2019-11-20,0,,365
+31748223,2019,BMJ (Clinical research ed.),2019-11-20,0,,365
+31774950,2019,The New England journal of medicine,2019-11-27,1,35,0
+31774954,2019,The New England journal of medicine,2019-11-27,0,,365
+31774955,2019,The New England journal of medicine,2019-11-27,4,100,0
+31774956,2019,The New England journal of medicine,2019-11-27,2,154,0
+31791688,2019,"Lancet (London, England)",2019-11-29,0,,365
+31794625,2019,JAMA,2019-12-03,0,,365
+31800986,2019,The New England journal of medicine,2019-12-04,0,,365
+31800987,2019,The New England journal of medicine,2019-12-04,1,267,0
+31800988,2019,The New England journal of medicine,2019-12-04,3,106,0
+31801725,2019,BMJ (Clinical research ed.),2019-12-04,0,,365
+31813633,2019,"Lancet (London, England)",2019-12-05,1,250,0
+31813635,2019,"Lancet (London, England)",2019-12-05,2,141,0
+31813636,2019,"Lancet (London, England)",2019-12-05,2,141,0
+31813637,2019,"Lancet (London, England)",2019-12-05,0,,365
+31821429,2019,JAMA,2019-12-10,0,,365
+31836196,2019,"Lancet (London, England)",2019-12-10,1,161,0
+31825569,2019,The New England journal of medicine,2019-12-11,1,308,0
+31826336,2019,The New England journal of medicine,2019-12-11,0,,365
+31839279,2019,"Lancet (London, England)",2019-12-12,0,,365
+31846014,2019,JAMA,2019-12-17,0,,365
+31846016,2019,JAMA,2019-12-17,0,,365
+31862249,2019,"Lancet (London, England)",2019-12-17,0,,365
+31851795,2019,The New England journal of medicine,2019-12-18,3,279,0
+31851799,2019,The New England journal of medicine,2019-12-18,8,69,0
+31852676,2019,BMJ (Clinical research ed.),2019-12-18,0,,365
+31868632,2019,"Lancet (London, England)",2019-12-21,1,202,0
+38169488,2024,The New England journal of medicine,2024-01-03,0,,365
+38197816,2024,The New England journal of medicine,2024-01-10,1,230,0
+38197817,2024,The New England journal of medicine,2024-01-10,1,324,0
+38219767,2024,"Lancet (London, England)",2024-01-11,0,,365
+38219773,2024,"Lancet (London, England)",2024-01-11,0,,365
+38224710,2024,"Lancet (London, England)",2024-01-12,1,258,0
+38227032,2024,JAMA,2024-01-16,0,,365
+38227033,2024,JAMA,2024-01-16,10,30,0
+38227034,2024,JAMA,2024-01-16,1,228,0
+38231623,2024,The New England journal of medicine,2024-01-17,0,,365
+38231624,2024,The New England journal of medicine,2024-01-17,0,,365
+38233068,2024,BMJ (Clinical research ed.),2024-01-17,1,363,0
+38246194,2024,"Lancet (London, England)",2024-01-18,0,,365
+38262430,2024,"Lancet (London, England)",2024-01-20,0,,365
+38265644,2024,The New England journal of medicine,2024-01-24,3,205,0
+38497706,2024,JAMA,2024-01-30,1,220,0
+38294972,2024,The New England journal of medicine,2024-01-31,2,128,0
+38294973,2024,The New England journal of medicine,2024-01-31,0,,365
+38294974,2024,The New England journal of medicine,2024-01-31,0,,365
+38309280,2024,"Lancet (London, England)",2024-01-31,1,303,0
+38310910,2024,"Lancet (London, England)",2024-02-01,0,,365
+38330980,2024,"Lancet (London, England)",2024-02-05,0,,365
+38324415,2024,JAMA,2024-02-07,6,173,0
+38324483,2024,The New England journal of medicine,2024-02-07,15,35,0
+38324484,2024,The New England journal of medicine,2024-02-07,0,,365
+38325873,2024,BMJ (Clinical research ed.),2024-02-07,3,282,0
+38329148,2024,The New England journal of medicine,2024-02-08,1,264,0
+38329440,2024,JAMA,2024-02-08,0,,365
+38342126,2024,"Lancet (London, England)",2024-02-08,0,,365
+38342128,2024,"Lancet (London, England)",2024-02-08,0,,365
+38349371,2024,JAMA,2024-02-13,0,,365
+38364839,2024,"Lancet (London, England)",2024-02-13,1,234,0
+38364841,2024,"Lancet (London, England)",2024-02-13,2,234,0
+38354138,2024,The New England journal of medicine,2024-02-14,0,,365
+38354139,2024,The New England journal of medicine,2024-02-14,1,309,0
+38354140,2024,The New England journal of medicine,2024-02-14,0,,365
+38367643,2024,"Lancet (London, England)",2024-02-14,0,,365
+38368901,2024,"Lancet (London, England)",2024-02-15,0,,365
+38363577,2024,JAMA,2024-02-16,3,308,0
+38381664,2024,The New England journal of medicine,2024-02-21,3,273,0
+38381675,2024,The New England journal of medicine,2024-02-21,0,,365
+38402886,2024,"Lancet (London, England)",2024-02-22,0,,365
+38402887,2024,"Lancet (London, England)",2024-02-22,0,,365
+38393328,2024,The New England journal of medicine,2024-02-23,1,230,0
+38407394,2024,The New England journal of medicine,2024-02-25,1,66,0
+38416430,2024,The New England journal of medicine,2024-02-28,2,6,0
+38446675,2024,The New England journal of medicine,2024-03-06,9,75,0
+38446792,2024,JAMA,2024-03-06,0,,365
+38461840,2024,"Lancet (London, England)",2024-03-07,0,,365
+38461841,2024,"Lancet (London, England)",2024-03-07,3,319,0
+38461843,2024,"Lancet (London, England)",2024-03-07,0,,365
+38461844,2024,"Lancet (London, England)",2024-03-07,1,100,0
+38460161,2024,JAMA,2024-03-09,6,131,0
+38484756,2024,"Lancet (London, England)",2024-03-11,0,,365
+38471724,2024,BMJ (Clinical research ed.),2024-03-12,0,,365
+38490230,2024,"Lancet (London, England)",2024-03-12,0,,365
+38477988,2024,The New England journal of medicine,2024-03-13,2,198,0
+38497992,2024,JAMA,2024-03-18,1,360,0
+38501214,2024,JAMA,2024-03-19,1,114,0
+38502074,2024,JAMA,2024-03-19,0,,365
+38507751,2024,The New England journal of medicine,2024-03-20,5,38,0
+38521086,2024,"Lancet (London, England)",2024-03-20,5,58,0
+38530261,2024,JAMA,2024-03-26,1,302,0
+38555928,2024,"Lancet (London, England)",2024-03-28,0,,365
+38563835,2024,JAMA,2024-04-02,1,274,0
+38568601,2024,JAMA,2024-04-03,0,,365
+38598572,2024,The New England journal of medicine,2024-04-03,3,227,0
+38598573,2024,The New England journal of medicine,2024-04-03,0,,365
+38598574,2024,The New England journal of medicine,2024-04-03,0,,365
+38583454,2024,"Lancet (London, England)",2024-04-04,0,,365
+38587233,2024,The New England journal of medicine,2024-04-06,11,31,0
+38587237,2024,The New England journal of medicine,2024-04-06,19,39,0
+38587254,2024,The New England journal of medicine,2024-04-06,1,270,0
+38587239,2024,The New England journal of medicine,2024-04-07,10,60,0
+38587241,2024,The New England journal of medicine,2024-04-07,4,165,0
+38587247,2024,The New England journal of medicine,2024-04-07,4,97,0
+38587249,2024,The New England journal of medicine,2024-04-07,6,97,0
+38587261,2024,The New England journal of medicine,2024-04-07,4,204,0
+38599220,2024,"Lancet (London, England)",2024-04-07,16,101,0
+38587822,2024,JAMA,2024-04-08,2,268,0
+38587995,2024,The New England journal of medicine,2024-04-08,9,54,0
+38588025,2024,The New England journal of medicine,2024-04-08,9,88,0
+38604209,2024,"Lancet (London, England)",2024-04-08,3,112,0
+38604212,2024,"Lancet (London, England)",2024-04-08,3,145,0
+38604213,2024,"Lancet (London, England)",2024-04-08,1,268,0
+38598794,2024,The New England journal of medicine,2024-04-10,1,310,0
+38598795,2024,The New England journal of medicine,2024-04-10,3,204,0
+38808490,2024,BMJ (Clinical research ed.),2024-04-10,0,,365
+38639723,2024,JAMA,2024-04-19,1,346,0
+38639729,2024,JAMA,2024-04-19,1,346,0
+38657245,2024,The New England journal of medicine,2024-04-24,1,241,0
+38669354,2024,The New England journal of medicine,2024-04-26,0,,365
+38683596,2024,JAMA,2024-04-29,1,242,0
+38697170,2024,"Lancet (London, England)",2024-04-29,0,,365
+38692292,2024,The New England journal of medicine,2024-05-01,0,,365
+38696203,2024,JAMA,2024-05-02,0,,365
+38705160,2024,"Lancet (London, England)",2024-05-02,0,,365
+38704172,2024,"Lancet (London, England)",2024-05-04,0,,365
+38709215,2024,The New England journal of medicine,2024-05-05,3,199,0
+38718358,2024,The New England journal of medicine,2024-05-08,7,145,0
+38722621,2024,JAMA,2024-05-09,0,,365
+38735299,2024,"Lancet (London, England)",2024-05-09,0,,365
+38739079,2024,The New England journal of medicine,2024-05-13,7,154,0
+38754454,2024,"Lancet (London, England)",2024-05-13,0,,365
+38744428,2024,JAMA,2024-05-14,0,,365
+38744430,2024,JAMA,2024-05-14,0,,365
+38749032,2024,The New England journal of medicine,2024-05-15,2,265,0
+38749033,2024,The New England journal of medicine,2024-05-15,10,131,0
+38749550,2024,BMJ (Clinical research ed.),2024-05-15,2,229,0
+38761811,2024,"Lancet (London, England)",2024-05-15,1,206,0
+38752650,2024,The New England journal of medicine,2024-05-16,0,,365
+38763153,2024,"Lancet (London, England)",2024-05-16,0,,365
+38763154,2024,"Lancet (London, England)",2024-05-16,0,,365
+38768626,2024,"Lancet (London, England)",2024-05-17,0,,365
+38762797,2024,JAMA,2024-05-19,1,200,0
+38762798,2024,JAMA,2024-05-19,0,,365
+38762800,2024,JAMA,2024-05-19,0,,365
+38767248,2024,The New England journal of medicine,2024-05-19,1,290,0
+38767614,2024,The New England journal of medicine,2024-05-20,4,159,0
+38782004,2024,"Lancet (London, England)",2024-05-20,1,354,0
+38776073,2024,JAMA,2024-05-22,2,80,0
+38795716,2024,"Lancet (London, England)",2024-05-22,5,175,0
+38795719,2024,"Lancet (London, England)",2024-05-22,3,141,0
+38785209,2024,The New England journal of medicine,2024-05-24,15,76,0
+38804514,2024,The New England journal of medicine,2024-05-25,0,,365
+38804517,2024,The New England journal of medicine,2024-05-28,5,245,0
+38806195,2024,BMJ (Clinical research ed.),2024-05-28,9,143,0
+38809174,2024,The New England journal of medicine,2024-05-29,1,296,0
+38824941,2024,"Lancet (London, England)",2024-05-30,1,299,0
+38819395,2024,The New England journal of medicine,2024-05-31,1,195,0
+38819658,2024,The New England journal of medicine,2024-05-31,1,288,0
+38819983,2024,JAMA,2024-05-31,5,97,0
+38820078,2024,The New England journal of medicine,2024-05-31,0,,365
+38820549,2024,JAMA,2024-05-31,4,257,0
+38828933,2024,The New England journal of medicine,2024-06-01,4,140,0
+38828955,2024,The New England journal of medicine,2024-06-01,1,352,0
+38824442,2024,JAMA,2024-06-02,0,,365
+38828945,2024,The New England journal of medicine,2024-06-02,1,351,0
+38828946,2024,The New England journal of medicine,2024-06-02,0,,365
+38828951,2024,The New England journal of medicine,2024-06-02,3,139,0
+38828984,2024,The New England journal of medicine,2024-06-02,1,352,0
+38832972,2024,The New England journal of medicine,2024-06-03,6,119,0
+38843860,2024,"Lancet (London, England)",2024-06-03,0,,365
+38848738,2024,"Lancet (London, England)",2024-06-04,1,111,0
+38839101,2024,BMJ (Clinical research ed.),2024-06-05,1,182,0
+38851203,2024,"Lancet (London, England)",2024-06-05,0,,365
+38842520,2024,The New England journal of medicine,2024-06-06,0,,365
+38842799,2024,JAMA,2024-06-06,0,,365
+38852600,2024,"Lancet (London, England)",2024-06-06,1,176,0
+38847460,2024,The New England journal of medicine,2024-06-07,2,221,0
+38857611,2024,"Lancet (London, England)",2024-06-07,10,123,0
+38856224,2024,The New England journal of medicine,2024-06-08,4,199,0
+38857019,2024,JAMA,2024-06-10,0,,365
+38876132,2024,"Lancet (London, England)",2024-06-11,0,,365
+38876133,2024,"Lancet (London, England)",2024-06-11,4,80,0
+38864155,2024,JAMA,2024-06-12,2,0,0
+38865168,2024,The New England journal of medicine,2024-06-12,7,71,0
+38869091,2024,The New England journal of medicine,2024-06-13,2,242,0
+38880108,2024,"Lancet (London, England)",2024-06-13,0,,365
+38873723,2024,JAMA,2024-06-14,0,,365
+38875111,2024,The New England journal of medicine,2024-06-14,3,0,0
+38884324,2024,The New England journal of medicine,2024-06-14,5,137,0
+38884332,2024,The New England journal of medicine,2024-06-14,4,180,0
+38879261,2024,"Lancet (London, England)",2024-06-15,0,,365
+38884347,2024,The New England journal of medicine,2024-06-16,0,,365
+38884982,2024,JAMA,2024-06-17,1,282,0
+38886011,2024,BMJ (Clinical research ed.),2024-06-17,0,,365
+38897625,2024,BMJ (Clinical research ed.),2024-06-19,0,,365
+38908392,2024,"Lancet (London, England)",2024-06-19,0,,365
+38912654,2024,The New England journal of medicine,2024-06-21,8,159,0
+38924731,2024,The New England journal of medicine,2024-06-26,3,141,0
+38924732,2024,The New England journal of medicine,2024-06-26,1,170,0
+38924756,2024,The New England journal of medicine,2024-06-26,3,139,0
+38925803,2024,BMJ (Clinical research ed.),2024-06-26,7,122,0
+38944045,2024,"Lancet (London, England)",2024-06-26,0,,365
+38945140,2024,"Lancet (London, England)",2024-06-27,5,77,0
+38959480,2024,The New England journal of medicine,2024-07-03,3,109,0
+38971175,2024,"Lancet (London, England)",2024-07-03,0,,365
+38991582,2024,"Lancet (London, England)",2024-07-08,0,,365
+38986549,2024,BMJ (Clinical research ed.),2024-07-10,0,,365
+39018531,2024,The New England journal of medicine,2024-07-17,2,196,0
+39018532,2024,The New England journal of medicine,2024-07-17,0,,365
+39033766,2024,"Lancet (London, England)",2024-07-18,0,,365
+39033010,2024,"Lancet (London, England)",2024-07-20,0,,365
+39037800,2024,JAMA,2024-07-22,2,157,0
+39037892,2024,JAMA,2024-07-22,0,,365
+39043397,2024,BMJ (Clinical research ed.),2024-07-23,0,,365
+39046157,2024,The New England journal of medicine,2024-07-24,1,282,0
+39047240,2024,The New England journal of medicine,2024-07-24,0,,365
+39048132,2024,BMJ (Clinical research ed.),2024-07-24,0,,365
+39067461,2024,"Lancet (London, England)",2024-07-24,1,287,0
+39083780,2024,The New England journal of medicine,2024-07-31,0,,365
+39096924,2024,"Lancet (London, England)",2024-07-31,0,,365
+39096929,2024,"Lancet (London, England)",2024-07-31,0,,365
+39110436,2024,JAMA,2024-08-07,1,143,0
+39141382,2024,JAMA,2024-08-14,0,,365
+39153816,2024,"Lancet (London, England)",2024-08-17,2,132,0
+39153817,2024,"Lancet (London, England)",2024-08-17,0,,365
+39153818,2024,"Lancet (London, England)",2024-08-17,0,,365
+39158894,2024,JAMA,2024-08-19,3,142,0
+39167806,2024,The New England journal of medicine,2024-08-21,1,216,0
+39167807,2024,The New England journal of medicine,2024-08-21,0,,365
+39212270,2024,JAMA,2024-08-30,5,73,0
+39213187,2024,The New England journal of medicine,2024-08-30,5,20,0
+39213194,2024,The New England journal of medicine,2024-08-30,3,228,0
+39215620,2024,JAMA,2024-08-31,1,159,0
+39215972,2024,JAMA,2024-08-31,0,,365
+39216092,2024,The New England journal of medicine,2024-08-31,4,0,0
+39216093,2024,The New England journal of medicine,2024-08-31,3,247,0
+39216095,2024,The New England journal of medicine,2024-08-31,0,,365
+39216096,2024,The New England journal of medicine,2024-08-31,5,117,0
+39216976,2024,"Lancet (London, England)",2024-08-31,0,,365
+39225258,2024,The New England journal of medicine,2024-09-01,6,30,0
+39225267,2024,The New England journal of medicine,2024-09-01,8,193,0
+39225274,2024,The New England journal of medicine,2024-09-01,6,180,0
+39225278,2024,The New England journal of medicine,2024-09-01,6,0,0
+39221629,2024,JAMA,2024-09-02,1,259,0
+39225259,2024,The New England journal of medicine,2024-09-02,0,,365
+39236727,2024,"Lancet (London, England)",2024-09-02,3,121,0
+39236729,2024,"Lancet (London, England)",2024-09-02,7,119,0
+39231342,2024,The New England journal of medicine,2024-09-04,0,,365
+39231343,2024,The New England journal of medicine,2024-09-04,3,68,0
+39235816,2024,JAMA,2024-09-05,2,189,0
+39248309,2024,The New England journal of medicine,2024-09-09,1,193,0
+39254466,2024,The New England journal of medicine,2024-09-10,0,,365
+39254740,2024,The New England journal of medicine,2024-09-10,5,101,0
+39258838,2024,The New England journal of medicine,2024-09-10,3,225,0
+39270686,2024,"Lancet (London, England)",2024-09-10,5,101,0
+39259563,2024,JAMA,2024-09-11,1,336,0
+39260878,2024,BMJ (Clinical research ed.),2024-09-11,0,,365
+39264623,2024,JAMA,2024-09-12,5,90,0
+39268857,2024,The New England journal of medicine,2024-09-13,3,103,0
+39284329,2024,"Lancet (London, England)",2024-09-13,0,,365
+39282905,2024,The New England journal of medicine,2024-09-14,4,191,0
+39282907,2024,The New England journal of medicine,2024-09-14,1,179,0
+39282896,2024,The New England journal of medicine,2024-09-15,5,66,0
+39282902,2024,The New England journal of medicine,2024-09-15,5,130,0
+39282910,2024,The New England journal of medicine,2024-09-15,5,222,0
+39293462,2024,"Lancet (London, England)",2024-09-15,2,213,0
+39282913,2024,The New England journal of medicine,2024-09-16,0,,365
+39283649,2024,JAMA,2024-09-16,1,313,0
+39284610,2024,BMJ (Clinical research ed.),2024-09-16,0,,365
+39292927,2024,The New England journal of medicine,2024-09-18,1,301,0
+39292928,2024,The New England journal of medicine,2024-09-18,0,,365
+39306468,2024,"Lancet (London, England)",2024-09-21,0,,365
+39374319,2024,JAMA,2024-09-23,4,206,0
+39320879,2024,JAMA,2024-09-25,0,,365
+39321361,2024,The New England journal of medicine,2024-09-25,0,,365
+39321363,2024,The New England journal of medicine,2024-09-25,1,249,0
+39322237,2024,BMJ (Clinical research ed.),2024-09-25,0,,365
+39330966,2024,The New England journal of medicine,2024-09-26,0,,365
+39348147,2024,JAMA,2024-09-30,2,107,0
+39589370,2024,The New England journal of medicine,2024-10-02,3,201,0
+39361311,2024,JAMA,2024-10-03,0,,365
+39368841,2024,"Lancet (London, England)",2024-10-05,0,,365
+39382222,2024,JAMA,2024-10-09,0,,365
+39382234,2024,JAMA,2024-10-09,0,,365
+39382241,2024,JAMA,2024-10-09,14,84,0
+39382244,2024,JAMA,2024-10-09,0,,365
+39383454,2024,The New England journal of medicine,2024-10-09,1,267,0
+39392741,2024,JAMA,2024-10-11,0,,365
+39396350,2024,"Lancet (London, England)",2024-10-12,0,,365
+39419054,2024,"Lancet (London, England)",2024-10-14,2,147,0
+39406449,2024,BMJ (Clinical research ed.),2024-10-15,0,,365
+39413375,2024,The New England journal of medicine,2024-10-16,1,210,0
+39413377,2024,The New England journal of medicine,2024-10-16,0,,365
+39426385,2024,"Lancet (London, England)",2024-10-16,2,191,0
+39426836,2024,"Lancet (London, England)",2024-10-19,0,,365
+39432296,2024,JAMA,2024-10-21,0,,365
+39442958,2024,BMJ (Clinical research ed.),2024-10-23,0,,365
+39491870,2024,"Lancet (London, England)",2024-10-23,5,49,0
+39445704,2024,The New England journal of medicine,2024-10-24,0,,365
+39453772,2024,The New England journal of medicine,2024-10-25,3,249,0
+39454050,2024,JAMA,2024-10-25,0,,365
+39460694,2024,The New England journal of medicine,2024-10-25,3,125,0
+39461792,2024,"Lancet (London, England)",2024-10-26,2,81,0
+39466903,2024,The New England journal of medicine,2024-10-28,11,21,0
+39481425,2024,"Lancet (London, England)",2024-10-28,0,,365
+39475399,2024,The New England journal of medicine,2024-10-30,7,186,0
+39476339,2024,The New England journal of medicine,2024-10-30,7,90,0
+39476340,2024,The New England journal of medicine,2024-10-30,3,217,0
+39476341,2024,The New England journal of medicine,2024-10-30,0,,365
+39488224,2024,"Lancet (London, England)",2024-10-30,0,,365
+39488229,2024,"Lancet (London, England)",2024-10-30,0,,365
+39480216,2024,The New England journal of medicine,2024-10-31,7,60,0
+39480221,2024,The New England journal of medicine,2024-10-31,7,60,0
+39489149,2024,JAMA,2024-11-03,0,,365
+39504520,2024,The New England journal of medicine,2024-11-06,0,,365
+39527075,2024,JAMA,2024-11-11,2,112,0
+39547249,2024,"Lancet (London, England)",2024-11-12,0,,365
+39547252,2024,"Lancet (London, England)",2024-11-12,1,317,0
+39535768,2024,JAMA,2024-11-13,0,,365
+39541094,2024,The New England journal of medicine,2024-11-14,0,,365
+39550172,2024,"Lancet (London, England)",2024-11-16,1,279,0
+39555820,2024,The New England journal of medicine,2024-11-16,4,111,0
+39555822,2024,The New England journal of medicine,2024-11-16,3,219,0
+39555826,2024,The New England journal of medicine,2024-11-16,13,98,0
+39555827,2024,The New England journal of medicine,2024-11-16,6,109,0
+39555814,2024,The New England journal of medicine,2024-11-17,2,172,0
+39555823,2024,The New England journal of medicine,2024-11-17,17,115,0
+39556769,2024,JAMA,2024-11-18,2,123,0
+39557487,2024,BMJ (Clinical research ed.),2024-11-18,0,,365
+39565030,2024,The New England journal of medicine,2024-11-20,5,103,0
+39565980,2024,The New England journal of medicine,2024-11-20,14,142,0
+39565988,2024,The New England journal of medicine,2024-11-20,15,121,0
+39565989,2024,The New England journal of medicine,2024-11-20,16,121,0
+39565990,2024,The New England journal of medicine,2024-11-20,0,,365
+39579782,2024,"Lancet (London, England)",2024-11-20,2,296,0
+39581202,2024,"Lancet (London, England)",2024-11-21,6,111,0
+39580202,2024,"Lancet (London, England)",2024-11-23,5,188,0
+39602624,2024,The New England journal of medicine,2024-11-27,1,156,0
+39602629,2024,The New England journal of medicine,2024-11-27,0,,365
+39602630,2024,The New England journal of medicine,2024-11-27,2,209,0
+39626899,2024,BMJ (Clinical research ed.),2024-12-03,2,52,0
+39644913,2024,"Lancet (London, England)",2024-12-04,1,309,0
+39774313,2024,The New England journal of medicine,2024-12-04,0,,365
+39651791,2024,The New England journal of medicine,2024-12-07,2,152,0
+39652675,2024,The New England journal of medicine,2024-12-09,1,168,0
+39660834,2024,The New England journal of medicine,2024-12-11,3,293,0
+39665649,2024,The New England journal of medicine,2024-12-12,2,253,0
+39681397,2024,BMJ (Clinical research ed.),2024-12-16,0,,365
+39689944,2024,BMJ (Clinical research ed.),2024-12-17,0,,365
+39706209,2024,"Lancet (London, England)",2024-12-17,7,93,0
+39693541,2024,The New England journal of medicine,2024-12-18,2,0,0
+39693542,2024,The New England journal of medicine,2024-12-18,2,0,0
+39709979,2024,"Lancet (London, England)",2024-12-19,0,,365
+30699301,2019,The New England journal of medicine,2019-01-30,0,,365
+31166681,2019,The New England journal of medicine,2019-06-04,0,,365
+31483964,2019,The New England journal of medicine,2019-09-04,0,,365
+31593262,2019,JAMA,2019-10-08,0,,365
+31804680,2019,JAMA,2019-12-05,1,138,0
+31886828,2019,JAMA,2019-12-30,0,,365
+38477987,2024,The New England journal of medicine,2024-03-13,0,,365
+38869931,2024,The New England journal of medicine,2024-06-13,0,,365
+39172446,2024,JAMA,2024-08-22,2,133,0
+39466640,2024,JAMA,2024-10-28,11,21,0
+39540799,2024,JAMA,2024-11-14,0,,365
+39556379,2024,JAMA,2024-11-18,3,80,0
+39556768,2024,JAMA,2024-11-18,0,,365
+39602173,2024,JAMA,2024-11-27,2,158,0
+39602290,2024,JAMA,2024-11-27,0,,365
+39616603,2024,JAMA,2024-12-01,0,,365
+39621340,2024,JAMA,2024-12-02,0,,365
+39652885,2024,JAMA,2024-12-09,0,,365
+39655786,2024,The New England journal of medicine,2024-12-09,8,23,0
+39657224,2024,JAMA,2024-12-10,0,,365
+39657981,2024,JAMA,2024-12-10,0,,365
+39658862,2024,JAMA,2024-12-10,0,,365
+39665585,2024,JAMA,2024-12-12,0,,365
+39671272,2024,JAMA,2024-12-13,1,291,0

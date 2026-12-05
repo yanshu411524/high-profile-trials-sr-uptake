@@ -1,0 +1,28 @@
+=== 缺失情况 ===
+n_randomized缺失: 276 / 686 
+industry_funding缺失: NA 
+oa分布: False 131 True 553 unknown 2 
+icd分布 top: other, circulatory, neoplasm, infection, respiratory, digestive, endocrine, nervous 
+
+完整病例 n = 410 
+
+=== 1) >=1篇 逻辑回归（校正） ===
+        2.5 % 97.5 % 
+ 1.231  0.788  1.923 
+
+=== 2) 篇数 负二项（校正） ===
+        2.5 % 97.5 % 
+ 1.305  0.965  1.767 
+
+=== 3) 时间到首篇 Cox（校正，注意非PH） ===
+        2.5 % 97.5 % 
+ 1.233  0.934  1.628 
+Schoenfeld: NA 
+
+=== 4) 只校正期刊+ICD（缺失更少的模型） ===
+        2.5 % 97.5 % 
+ 1.600  1.153  2.225 
+        2.5 % 97.5 % 
+ 1.398  1.100  1.778 
+        2.5 % 97.5 % 
+ 1.431  1.155  1.774 

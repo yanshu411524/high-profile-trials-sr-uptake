@@ -1,0 +1,687 @@
+﻿index_pmid,cohort,journal,index_date,oa,oa_status,n_randomized,industry_funding,icd11_chapter
+30620370,2019,JAMA,2019-01-08,True,green,,0,circulatory
+30620371,2019,JAMA,2019-01-08,True,green,440,0,circulatory
+30635141,2019,"Lancet (London, England)",2019-01-08,True,hybrid,,0,maternal
+30625052,2019,The New England journal of medicine,2019-01-09,False,closed,37,1,neoplasm
+30625070,2019,The New England journal of medicine,2019-01-09,True,bronze,,1,other
+30644982,2019,JAMA,2019-01-15,True,bronze,73,1,digestive
+30644983,2019,JAMA,2019-01-15,True,bronze,110,0,nervous
+30650322,2019,The New England journal of medicine,2019-01-16,True,bronze,522,1,other
+30650326,2019,The New England journal of medicine,2019-01-16,True,green,,1,other
+30667502,2019,JAMA,2019-01-22,True,hybrid,,0,digestive
+30673543,2019,The New England journal of medicine,2019-01-23,True,bronze,445,1,nervous
+30673547,2019,The New England journal of medicine,2019-01-23,True,bronze,1364,1,other
+30674451,2019,BMJ (Clinical research ed.),2019-01-23,True,hybrid,84,0,musculoskeletal
+30696573,2019,"Lancet (London, England)",2019-01-26,True,hybrid,,0,maternal
+30694322,2019,JAMA,2019-01-29,True,bronze,372,0,respiratory
+30699054,2019,The New England journal of medicine,2019-01-30,True,bronze,886,1,other
+30699314,2019,The New England journal of medicine,2019-01-30,True,bronze,1548,1,other
+30699315,2019,The New England journal of medicine,2019-01-30,True,bronze,,1,musculoskeletal
+30700408,2019,BMJ (Clinical research ed.),2019-01-30,True,hybrid,,0,other
+30712901,2019,"Lancet (London, England)",2019-02-02,True,hybrid,1387,0,other
+30721294,2019,JAMA,2019-02-05,True,bronze,200,0,musculoskeletal
+30721296,2019,JAMA,2019-02-05,True,bronze,,0,other
+30726689,2019,The New England journal of medicine,2019-02-06,False,closed,,1,infection
+30726692,2019,The New England journal of medicine,2019-02-06,True,bronze,,1,respiratory
+30726693,2019,The New England journal of medicine,2019-02-06,True,bronze,23,1,other
+30738649,2019,"Lancet (London, England)",2019-02-06,True,hybrid,581,1,circulatory
+30733197,2019,BMJ (Clinical research ed.),2019-02-07,True,hybrid,112,0,other
+30739745,2019,"Lancet (London, England)",2019-02-07,True,green,,1,circulatory
+30739747,2019,"Lancet (London, England)",2019-02-07,True,green,250,0,other
+30747964,2019,JAMA,2019-02-12,True,green,556,1,other
+30755451,2019,BMJ (Clinical research ed.),2019-02-12,True,hybrid,,1,respiratory
+30763195,2019,The New England journal of medicine,2019-02-13,True,bronze,,1,infection
+30763142,2019,The New England journal of medicine,2019-02-14,True,bronze,1509,1,neoplasm
+30782342,2019,"Lancet (London, England)",2019-02-14,True,hybrid,,1,mental
+30782343,2019,"Lancet (London, England)",2019-02-14,True,bronze,141,0,other
+30779529,2019,The New England journal of medicine,2019-02-16,True,bronze,,1,neoplasm
+30779531,2019,The New England journal of medicine,2019-02-16,True,bronze,886,1,neoplasm
+30772908,2019,JAMA,2019-02-17,True,bronze,424,0,other
+30776290,2019,JAMA,2019-02-18,True,bronze,,0,respiratory
+30776295,2019,JAMA,2019-02-18,True,bronze,,1,other
+30779528,2019,The New England journal of medicine,2019-02-18,,err:Expecting value: line 1 column 1 (char 0),401,1,respiratory
+30779530,2019,The New England journal of medicine,2019-02-18,True,bronze,2003,1,other
+30792007,2019,"Lancet (London, England)",2019-02-18,False,closed,203,0,other
+30778597,2019,JAMA,2019-02-19,True,bronze,121,0,circulatory
+30786186,2019,The New England journal of medicine,2019-02-20,True,green,,1,neoplasm
+30786187,2019,The New England journal of medicine,2019-02-20,False,closed,,1,genitourinary
+30786196,2019,The New England journal of medicine,2019-02-20,True,bronze,,,infection
+30786997,2019,BMJ (Clinical research ed.),2019-02-20,True,hybrid,901,0,other
+30799062,2019,"Lancet (London, England)",2019-02-21,True,hybrid,,0,infection
+30794314,2019,JAMA,2019-02-22,True,bronze,356,0,other
+30808512,2019,"Lancet (London, England)",2019-02-23,True,green,93,0,endocrine
+30806695,2019,JAMA,2019-02-26,True,bronze,,0,circulatory
+30811909,2019,The New England journal of medicine,2019-02-27,True,bronze,647,1,neoplasm
+30827782,2019,"Lancet (London, England)",2019-02-28,True,green,,0,circulatory
+30827784,2019,"Lancet (London, England)",2019-02-28,False,closed,825,0,other
+30835307,2019,JAMA,2019-03-05,True,bronze,1025,0,endocrine
+30835308,2019,JAMA,2019-03-05,True,bronze,409,0,endocrine
+30835309,2019,JAMA,2019-03-05,True,bronze,,0,endocrine
+30850112,2019,"Lancet (London, England)",2019-03-05,True,green,,0,infection
+30851879,2019,"Lancet (London, England)",2019-03-06,True,hybrid,129,0,endocrine
+30855740,2019,The New England journal of medicine,2019-03-06,True,bronze,,1,other
+30855743,2019,The New England journal of medicine,2019-03-06,True,bronze,624,1,other
+30853151,2019,"Lancet (London, England)",2019-03-07,False,closed,175,0,circulatory
+30857647,2019,"Lancet (London, England)",2019-03-08,False,closed,,0,genitourinary
+30860055,2019,"Lancet (London, England)",2019-03-09,False,closed,,0,other
+30862377,2019,"Lancet (London, England)",2019-03-09,True,hybrid,718,0,circulatory
+30865791,2019,The New England journal of medicine,2019-03-13,True,bronze,,1,infection
+30865794,2019,The New England journal of medicine,2019-03-13,True,bronze,3000,1,infection
+30865795,2019,The New England journal of medicine,2019-03-13,True,bronze,3412,1,infection
+30865796,2019,The New England journal of medicine,2019-03-13,True,bronze,,1,other
+30878222,2019,"Lancet (London, England)",2019-03-14,True,hybrid,77,0,other
+30878226,2019,"Lancet (London, England)",2019-03-14,True,green,889,0,other
+30874754,2019,JAMA,2019-03-15,True,bronze,79,0,circulatory
+30874766,2019,JAMA,2019-03-15,True,bronze,2204,0,circulatory
+30883053,2019,The New England journal of medicine,2019-03-16,True,bronze,,1,circulatory
+30883058,2019,The New England journal of medicine,2019-03-16,True,bronze,1000,1,circulatory
+30883047,2019,The New England journal of medicine,2019-03-17,True,bronze,,1,other
+30883052,2019,The New England journal of medicine,2019-03-17,True,bronze,,1,other
+30883055,2019,The New England journal of medicine,2019-03-17,True,bronze,,1,circulatory
+30883056,2019,The New England journal of medicine,2019-03-17,True,bronze,6983,1,circulatory
+30883050,2019,The New England journal of medicine,2019-03-18,True,bronze,,1,other
+30883054,2019,The New England journal of medicine,2019-03-18,True,bronze,,1,circulatory
+30883057,2019,The New England journal of medicine,2019-03-18,True,hybrid,,1,circulatory
+30888743,2019,The New England journal of medicine,2019-03-19,True,bronze,5400,1,circulatory
+30893542,2019,The New England journal of medicine,2019-03-20,False,closed,,,other
+30910320,2019,"Lancet (London, England)",2019-03-22,False,closed,631,1,circulatory
+30910321,2019,"Lancet (London, England)",2019-03-22,True,bronze,782,0,maternal
+30903796,2019,JAMA,2019-03-23,True,bronze,1864,0,endocrine
+30907987,2019,The New England journal of medicine,2019-03-23,True,hybrid,19585,1,endocrine
+30912836,2019,JAMA,2019-03-26,True,bronze,460,0,respiratory
+30912838,2019,JAMA,2019-03-26,True,bronze,,0,circulatory
+30929895,2019,"Lancet (London, England)",2019-03-28,True,green,220,1,digestive
+30948284,2019,"Lancet (London, England)",2019-04-01,True,hybrid,,1,other
+30948286,2019,"Lancet (London, England)",2019-04-01,True,green,,1,other
+30943337,2019,The New England journal of medicine,2019-04-03,True,bronze,,1,other
+30955977,2019,"Lancet (London, England)",2019-04-04,True,green,637,1,neoplasm
+30964526,2019,JAMA,2019-04-09,True,bronze,,0,neoplasm
+30964527,2019,JAMA,2019-04-09,True,bronze,,0,neoplasm
+30970186,2019,The New England journal of medicine,2019-04-10,True,bronze,234,1,nervous
+30982686,2019,"Lancet (London, England)",2019-04-11,True,green,716,1,neoplasm
+30982687,2019,"Lancet (London, England)",2019-04-11,False,closed,99,0,neoplasm
+30990260,2019,The New England journal of medicine,2019-04-14,True,hybrid,,1,endocrine
+30995972,2019,"Lancet (London, England)",2019-04-14,True,bronze,1325,1,endocrine
+30990549,2019,JAMA,2019-04-16,True,bronze,,1,other
+30990550,2019,JAMA,2019-04-16,True,bronze,275,0,other
+31005385,2019,"Lancet (London, England)",2019-04-17,True,hybrid,404,0,nervous
+31005386,2019,"Lancet (London, England)",2019-04-17,True,green,,0,nervous
+31006575,2019,"Lancet (London, England)",2019-04-18,True,hybrid,,1,other
+31012933,2019,JAMA,2019-04-23,True,bronze,492,1,other
+31030981,2019,"Lancet (London, England)",2019-04-25,True,green,1050,0,other
+31030986,2019,"Lancet (London, England)",2019-04-25,True,green,,0,other
+31036337,2019,"Lancet (London, England)",2019-04-26,True,green,1006,1,circulatory
+31036336,2019,"Lancet (London, England)",2019-04-27,False,closed,,0,other
+31034184,2019,The New England journal of medicine,2019-04-28,True,bronze,,1,endocrine
+31037289,2019,JAMA,2019-04-29,True,bronze,264,0,endocrine
+31056291,2019,"Lancet (London, England)",2019-05-02,True,hybrid,720,1,other
+31050279,2019,The New England journal of medicine,2019-05-03,True,bronze,143,1,other
+31058986,2019,JAMA,2019-05-06,True,bronze,24,1,other
+31059641,2019,The New England journal of medicine,2019-05-06,True,bronze,,1,other
+31063573,2019,JAMA,2019-05-07,True,bronze,,0,circulatory
+31063574,2019,JAMA,2019-05-07,True,bronze,,1,neoplasm
+31063575,2019,JAMA,2019-05-07,True,bronze,3630,0,respiratory
+31067369,2019,The New England journal of medicine,2019-05-08,True,bronze,113,1,circulatory
+31067371,2019,The New England journal of medicine,2019-05-08,True,bronze,4153,1,maternal
+31079938,2019,"Lancet (London, England)",2019-05-09,False,closed,915,1,neoplasm
+31075187,2019,The New England journal of medicine,2019-05-10,True,bronze,267,1,nervous
+31097213,2019,"Lancet (London, England)",2019-05-13,True,hybrid,3427,0,digestive
+31087021,2019,JAMA,2019-05-14,True,bronze,,0,other
+31091372,2019,The New England journal of medicine,2019-05-15,True,bronze,5390,1,circulatory
+31091374,2019,The New England journal of medicine,2019-05-15,True,bronze,572,1,neoplasm
+31104832,2019,"Lancet (London, England)",2019-05-16,True,green,1076,0,infection
+31104833,2019,"Lancet (London, England)",2019-05-16,True,green,,1,other
+31104069,2019,JAMA,2019-05-19,True,bronze,,0,infection
+31112380,2019,The New England journal of medicine,2019-05-19,True,bronze,4000,1,other
+31112383,2019,The New England journal of medicine,2019-05-19,True,bronze,1006,1,respiratory
+31112384,2019,The New England journal of medicine,2019-05-19,True,green,,1,respiratory
+31112386,2019,The New England journal of medicine,2019-05-19,True,bronze,,1,respiratory
+31112379,2019,The New England journal of medicine,2019-05-20,True,bronze,576,1,respiratory
+31112385,2019,The New England journal of medicine,2019-05-20,True,bronze,,1,respiratory
+31116919,2019,The New England journal of medicine,2019-05-22,True,bronze,754,1,maternal
+31128924,2019,"Lancet (London, England)",2019-05-22,True,hybrid,,0,circulatory
+31128926,2019,"Lancet (London, England)",2019-05-22,True,hybrid,770,0,circulatory
+31130260,2019,"Lancet (London, England)",2019-05-23,False,closed,,1,musculoskeletal
+31335316,2019,BMJ (Clinical research ed.),2019-05-23,True,hybrid,,1,genitourinary
+31133406,2019,"Lancet (London, England)",2019-05-24,False,closed,1078,0,circulatory
+31135850,2019,JAMA,2019-05-28,True,bronze,520,0,neoplasm
+31141632,2019,The New England journal of medicine,2019-05-29,True,bronze,,1,other
+31150573,2019,The New England journal of medicine,2019-05-31,True,bronze,480,1,neoplasm
+31150574,2019,The New England journal of medicine,2019-05-31,True,bronze,525,1,neoplasm
+31157963,2019,The New England journal of medicine,2019-06-02,True,bronze,,1,neoplasm
+31157964,2019,The New England journal of medicine,2019-06-02,False,closed,1125,1,neoplasm
+31157366,2019,JAMA,2019-06-03,True,bronze,,0,endocrine
+31171419,2019,"Lancet (London, England)",2019-06-03,True,bronze,1085,0,other
+31162568,2019,JAMA,2019-06-04,True,bronze,,0,circulatory
+31162569,2019,JAMA,2019-06-04,True,bronze,,0,other
+31171523,2019,BMJ (Clinical research ed.),2019-06-06,True,hybrid,,0,circulatory
+31178152,2019,"Lancet (London, England)",2019-06-06,True,hybrid,2045,0,neoplasm
+31173679,2019,The New England journal of medicine,2019-06-07,True,bronze,2423,1,endocrine
+31186120,2019,"Lancet (London, England)",2019-06-08,False,closed,285,1,endocrine
+31180194,2019,The New England journal of medicine,2019-06-09,True,bronze,76,1,endocrine
+31189511,2019,"Lancet (London, England)",2019-06-09,True,green,4952,1,endocrine
+31184740,2019,JAMA,2019-06-11,True,bronze,,0,respiratory
+31185157,2019,The New England journal of medicine,2019-06-11,True,bronze,3183,1,endocrine
+31189035,2019,The New England journal of medicine,2019-06-12,True,bronze,813,1,neoplasm
+31204114,2019,"Lancet (London, England)",2019-06-13,True,hybrid,7830,1,infection
+31204115,2019,"Lancet (London, England)",2019-06-13,False,closed,208,1,circulatory
+31199090,2019,The New England journal of medicine,2019-06-14,True,bronze,274,1,other
+31227373,2019,"Lancet (London, England)",2019-06-18,False,closed,1200,1,neoplasm
+31227374,2019,"Lancet (London, England)",2019-06-18,False,closed,102,0,other
+31216398,2019,The New England journal of medicine,2019-06-19,True,bronze,,1,circulatory
+31229240,2019,"Lancet (London, England)",2019-06-19,True,green,120,1,neoplasm
+31237644,2019,JAMA,2019-06-25,True,bronze,3045,1,circulatory
+31237645,2019,JAMA,2019-06-25,True,bronze,2993,1,circulatory
+31265100,2019,JAMA,2019-07-02,True,bronze,698,0,musculoskeletal
+31269364,2019,The New England journal of medicine,2019-07-03,True,bronze,130,1,genitourinary
+31280967,2019,"Lancet (London, England)",2019-07-04,False,closed,605,1,dermatolog
+31259488,2019,The New England journal of medicine,2019-07-07,True,bronze,,1,other
+31287522,2019,JAMA,2019-07-09,True,bronze,,0,other
+31287523,2019,JAMA,2019-07-09,True,bronze,,0,other
+31291514,2019,The New England journal of medicine,2019-07-10,True,bronze,653,1,respiratory
+31291515,2019,The New England journal of medicine,2019-07-10,True,bronze,,1,other
+31291516,2019,The New England journal of medicine,2019-07-10,True,bronze,1186,1,nervous
+31311674,2019,"Lancet (London, England)",2019-07-13,False,closed,1466,1,nervous
+31310297,2019,JAMA,2019-07-16,True,bronze,,1,other
+31310299,2019,JAMA,2019-07-16,True,bronze,,0,respiratory
+31314965,2019,The New England journal of medicine,2019-07-17,True,hybrid,,1,infection
+31314966,2019,The New England journal of medicine,2019-07-17,True,green,,1,infection
+31314967,2019,The New England journal of medicine,2019-07-17,True,bronze,57,1,infection
+31326135,2019,"Lancet (London, England)",2019-07-17,True,hybrid,,0,musculoskeletal
+31327563,2019,"Lancet (London, England)",2019-07-18,True,hybrid,2336,0,other
+31334793,2019,JAMA,2019-07-23,True,bronze,,0,musculoskeletal
+31334795,2019,JAMA,2019-07-23,True,bronze,,0,circulatory
+31339676,2019,The New England journal of medicine,2019-07-24,True,bronze,613,1,infection
+31339677,2019,The New England journal of medicine,2019-07-24,True,bronze,1053,0,infection
+31340089,2019,The New England journal of medicine,2019-07-24,True,bronze,,1,genitourinary
+31340116,2019,The New England journal of medicine,2019-07-24,False,closed,305,1,genitourinary
+31365799,2019,The New England journal of medicine,2019-07-31,True,bronze,1565,1,other
+31365800,2019,The New England journal of medicine,2019-07-31,True,bronze,1592,1,other
+31365801,2019,The New England journal of medicine,2019-07-31,True,bronze,529,1,neoplasm
+31378394,2019,"Lancet (London, England)",2019-08-01,True,hybrid,,1,circulatory
+31378395,2019,"Lancet (London, England)",2019-08-01,True,hybrid,605,0,digestive
+31390500,2019,The New England journal of medicine,2019-08-07,True,green,,1,other
+31402112,2019,"Lancet (London, England)",2019-08-08,True,green,200,1,infection
+31402114,2019,"Lancet (London, England)",2019-08-08,False,closed,,1,dermatolog
+31427046,2019,"Lancet (London, England)",2019-08-16,False,closed,283,1,nervous
+31429896,2019,JAMA,2019-08-20,True,bronze,,0,nervous
+31433919,2019,The New England journal of medicine,2019-08-21,True,hybrid,6545,1,circulatory
+31451207,2019,"Lancet (London, England)",2019-08-23,False,closed,,1,respiratory
+31448738,2019,"Lancet (London, England)",2019-08-24,True,green,6838,1,other
+31454045,2019,JAMA,2019-08-27,True,bronze,355,0,other
+31454046,2019,JAMA,2019-08-27,True,bronze,,0,musculoskeletal
+31472930,2019,"Lancet (London, England)",2019-08-28,True,hybrid,,0,digestive
+31475794,2019,The New England journal of medicine,2019-09-01,True,hybrid,,1,circulatory
+31475795,2019,The New England journal of medicine,2019-09-01,True,bronze,,1,circulatory
+31475798,2019,The New England journal of medicine,2019-09-01,True,green,19220,1,circulatory
+31475799,2019,The New England journal of medicine,2019-09-01,True,bronze,4018,1,circulatory
+31475296,2019,JAMA,2019-09-02,True,bronze,,0,circulatory
+31475793,2019,The New England journal of medicine,2019-09-02,True,bronze,,1,circulatory
+31488369,2019,"Lancet (London, England)",2019-09-02,False,closed,1299,1,circulatory
+31488372,2019,"Lancet (London, England)",2019-09-02,True,bronze,,0,circulatory
+31479137,2019,JAMA,2019-09-03,True,bronze,,0,respiratory
+31479209,2019,The New England journal of medicine,2019-09-03,True,hybrid,2488,1,other
+31492505,2019,"Lancet (London, England)",2019-09-03,False,closed,1506,1,circulatory
+31483961,2019,The New England journal of medicine,2019-09-04,False,closed,89,1,nervous
+31483963,2019,The New England journal of medicine,2019-09-04,True,bronze,,1,respiratory
+31495497,2019,"Lancet (London, England)",2019-09-05,False,closed,230,0,other
+31500849,2019,"Lancet (London, England)",2019-09-06,True,hybrid,2701,1,circulatory
+31503307,2019,JAMA,2019-09-10,True,bronze,,0,other
+31503309,2019,JAMA,2019-09-10,True,bronze,210,0,musculoskeletal
+31509674,2019,The New England journal of medicine,2019-09-11,True,bronze,5517,1,digestive
+31522843,2019,"Lancet (London, England)",2019-09-12,True,hybrid,538,0,infection
+31522845,2019,"Lancet (London, England)",2019-09-12,True,green,77,1,maternal
+31522846,2019,"Lancet (London, England)",2019-09-12,True,hybrid,,0,other
+31522849,2019,"Lancet (London, England)",2019-09-12,True,green,120,1,other
+31533906,2019,"Lancet (London, England)",2019-09-15,True,green,148,1,circulatory
+31529007,2019,JAMA,2019-09-17,True,bronze,480,0,genitourinary
+31529008,2019,JAMA,2019-09-17,True,bronze,183,0,other
+31532959,2019,The New England journal of medicine,2019-09-18,True,bronze,303,1,other
+31532960,2019,The New England journal of medicine,2019-09-18,True,bronze,,1,other
+31533934,2019,BMJ (Clinical research ed.),2019-09-18,True,hybrid,105,0,circulatory
+31542292,2019,"Lancet (London, England)",2019-09-18,False,closed,1003,1,endocrine
+31535829,2019,The New England journal of medicine,2019-09-19,True,hybrid,,1,circulatory
+31536101,2019,JAMA,2019-09-19,True,bronze,6042,1,endocrine
+31543428,2019,"Lancet (London, England)",2019-09-19,True,green,448,1,other
+31553833,2019,The New England journal of medicine,2019-09-25,True,bronze,961,1,digestive
+31553834,2019,The New England journal of medicine,2019-09-25,True,bronze,769,1,digestive
+31553835,2019,The New England journal of medicine,2019-09-25,True,bronze,,1,respiratory
+31556978,2019,The New England journal of medicine,2019-09-26,True,bronze,9006,1,other
+31557429,2019,The New England journal of medicine,2019-09-26,True,bronze,,1,musculoskeletal
+31560372,2019,JAMA,2019-09-27,True,bronze,,0,respiratory
+31570258,2019,"Lancet (London, England)",2019-09-27,False,closed,,0,circulatory
+31562799,2019,The New England journal of medicine,2019-09-28,True,bronze,,1,neoplasm
+31562800,2019,The New England journal of medicine,2019-09-28,True,bronze,1140,1,neoplasm
+31566307,2019,The New England journal of medicine,2019-09-29,True,bronze,663,1,respiratory
+31566309,2019,The New England journal of medicine,2019-09-30,True,bronze,665,1,neoplasm
+31566937,2019,The New England journal of medicine,2019-09-30,True,bronze,255,1,neoplasm
+31582314,2019,"Lancet (London, England)",2019-09-30,True,green,579,0,respiratory
+31573637,2019,JAMA,2019-10-01,True,bronze,,0,respiratory
+31577035,2019,JAMA,2019-10-02,True,bronze,,0,respiratory
+31577036,2019,JAMA,2019-10-02,True,bronze,,0,respiratory
+31577396,2019,The New England journal of medicine,2019-10-02,True,bronze,584,1,circulatory
+31577874,2019,The New England journal of medicine,2019-10-02,True,bronze,382,1,other
+31577875,2019,The New England journal of medicine,2019-10-02,True,bronze,956,1,infection
+31577876,2019,The New England journal of medicine,2019-10-02,False,closed,53,1,infection
+31585944,2019,BMJ (Clinical research ed.),2019-10-04,True,hybrid,433,0,other
+31590988,2019,"Lancet (London, England)",2019-10-04,False,closed,,1,neoplasm
+31590989,2019,"Lancet (London, England)",2019-10-04,False,closed,3045,0,maternal
+31597020,2019,The New England journal of medicine,2019-10-04,True,bronze,,1,mental
+31593271,2019,JAMA,2019-10-08,True,bronze,,0,respiratory
+31593273,2019,JAMA,2019-10-08,True,bronze,,0,musculoskeletal
+31613432,2019,The New England journal of medicine,2019-10-14,True,bronze,,1,respiratory
+31623894,2019,"Lancet (London, England)",2019-10-14,True,hybrid,,0,nervous
+31615781,2019,BMJ (Clinical research ed.),2019-10-15,True,hybrid,7067,1,maternal
+31618539,2019,The New England journal of medicine,2019-10-16,True,bronze,366,1,circulatory
+31618560,2019,The New England journal of medicine,2019-10-16,True,bronze,168,1,endocrine
+31619437,2019,BMJ (Clinical research ed.),2019-10-16,True,hybrid,118,0,musculoskeletal
+31633896,2019,The New England journal of medicine,2019-10-20,True,bronze,532,1,respiratory
+31645286,2019,"Lancet (London, England)",2019-10-20,True,green,,0,other
+31645288,2019,"Lancet (London, England)",2019-10-20,False,closed,2132,0,neoplasm
+31634905,2019,JAMA,2019-10-21,True,bronze,1200,0,circulatory
+31638680,2019,JAMA,2019-10-22,True,bronze,,0,infection
+31638682,2019,JAMA,2019-10-22,True,bronze,,0,other
+31665578,2019,The New England journal of medicine,2019-10-30,True,bronze,,1,other
+31679946,2019,"Lancet (London, England)",2019-10-31,True,bronze,113,1,other
+31697873,2019,The New England journal of medicine,2019-10-31,True,bronze,403,1,other
+31679945,2019,"Lancet (London, England)",2019-11-01,True,bronze,301,1,neoplasm
+31688884,2019,JAMA,2019-11-05,True,bronze,,0,neoplasm
+31690561,2019,BMJ (Clinical research ed.),2019-11-05,True,hybrid,,0,other
+31693803,2019,The New England journal of medicine,2019-11-06,True,bronze,,1,other
+31693806,2019,The New England journal of medicine,2019-11-06,True,bronze,198,1,circulatory
+31694810,2019,BMJ (Clinical research ed.),2019-11-06,True,hybrid,1480,1,other
+31702883,2019,The New England journal of medicine,2019-11-08,False,closed,378,1,genitourinary
+31703120,2019,JAMA,2019-11-08,True,bronze,1312,0,endocrine
+31727409,2019,"Lancet (London, England)",2019-11-11,False,closed,78,1,digestive
+31727410,2019,"Lancet (London, England)",2019-11-11,False,closed,,0,musculoskeletal
+31714986,2019,JAMA,2019-11-12,True,bronze,779,0,other
+31732180,2019,"Lancet (London, England)",2019-11-12,True,green,187,1,other
+31722150,2019,The New England journal of medicine,2019-11-13,True,bronze,213,1,other
+31722152,2019,The New England journal of medicine,2019-11-13,True,bronze,207,1,digestive
+31722153,2019,The New England journal of medicine,2019-11-13,True,bronze,485,1,neoplasm
+31735560,2019,"Lancet (London, England)",2019-11-14,False,closed,,1,other
+31733140,2019,The New England journal of medicine,2019-11-16,True,bronze,4745,1,circulatory
+31733180,2019,The New England journal of medicine,2019-11-16,True,bronze,,1,circulatory
+31733181,2019,The New England journal of medicine,2019-11-16,True,bronze,,1,other
+31738483,2019,The New England journal of medicine,2019-11-18,True,bronze,2860,1,circulatory
+31742629,2019,JAMA,2019-11-19,True,bronze,113,0,digestive
+31742630,2019,JAMA,2019-11-19,True,bronze,540,0,maternal
+31742631,2019,JAMA,2019-11-19,True,bronze,,1,nervous
+31748208,2019,BMJ (Clinical research ed.),2019-11-20,True,hybrid,116,0,other
+31748223,2019,BMJ (Clinical research ed.),2019-11-20,True,hybrid,1381,0,other
+31774950,2019,The New England journal of medicine,2019-11-27,True,green,681,1,other
+31774954,2019,The New England journal of medicine,2019-11-27,True,bronze,,1,mental
+31774955,2019,The New England journal of medicine,2019-11-27,True,bronze,384,1,nervous
+31774956,2019,The New England journal of medicine,2019-11-27,True,bronze,83,1,other
+31791688,2019,"Lancet (London, England)",2019-11-29,True,hybrid,1566,0,neoplasm
+31794625,2019,JAMA,2019-12-03,True,bronze,,0,neoplasm
+31800986,2019,The New England journal of medicine,2019-12-04,True,hybrid,10005,1,other
+31800987,2019,The New England journal of medicine,2019-12-04,True,bronze,221,1,other
+31800988,2019,The New England journal of medicine,2019-12-04,False,closed,1672,1,nervous
+31801725,2019,BMJ (Clinical research ed.),2019-12-04,True,hybrid,648,0,circulatory
+31813633,2019,"Lancet (London, England)",2019-12-05,True,bronze,,1,digestive
+31813635,2019,"Lancet (London, England)",2019-12-05,False,closed,2135,0,neoplasm
+31813636,2019,"Lancet (London, England)",2019-12-05,True,green,4216,0,neoplasm
+31813637,2019,"Lancet (London, England)",2019-12-05,False,closed,303,1,musculoskeletal
+31821429,2019,JAMA,2019-12-10,True,bronze,1538,0,other
+31836196,2019,"Lancet (London, England)",2019-12-10,True,hybrid,104,0,other
+31825569,2019,The New England journal of medicine,2019-12-11,True,bronze,,1,neoplasm
+31826336,2019,The New England journal of medicine,2019-12-11,True,bronze,1360,1,other
+31839279,2019,"Lancet (London, England)",2019-12-12,True,green,,0,infection
+31846014,2019,JAMA,2019-12-17,True,bronze,,0,other
+31846016,2019,JAMA,2019-12-17,True,bronze,788,0,circulatory
+31862249,2019,"Lancet (London, England)",2019-12-17,True,green,,0,nervous
+31851795,2019,The New England journal of medicine,2019-12-18,True,bronze,362,1,other
+31851799,2019,The New England journal of medicine,2019-12-18,True,bronze,,1,neoplasm
+31852676,2019,BMJ (Clinical research ed.),2019-12-18,True,hybrid,,0,other
+31868632,2019,"Lancet (London, England)",2019-12-21,True,bronze,592,0,neoplasm
+38169488,2024,The New England journal of medicine,2024-01-03,True,bronze,,1,respiratory
+38197816,2024,The New England journal of medicine,2024-01-10,True,green,632,1,other
+38197817,2024,The New England journal of medicine,2024-01-10,True,bronze,,1,maternal
+38219767,2024,"Lancet (London, England)",2024-01-11,True,bronze,1950,0,digestive
+38219773,2024,"Lancet (London, England)",2024-01-11,False,closed,,0,digestive
+38224710,2024,"Lancet (London, England)",2024-01-12,True,hybrid,904,0,infection
+38227032,2024,JAMA,2024-01-16,True,green,239,0,other
+38227033,2024,JAMA,2024-01-16,True,green,501,0,neoplasm
+38227034,2024,JAMA,2024-01-16,True,green,,1,circulatory
+38231623,2024,The New England journal of medicine,2024-01-17,True,bronze,32877,1,maternal
+38231624,2024,The New England journal of medicine,2024-01-17,True,bronze,1208,1,infection
+38233068,2024,BMJ (Clinical research ed.),2024-01-17,True,hybrid,242,0,other
+38246194,2024,"Lancet (London, England)",2024-01-18,False,closed,157,1,neoplasm
+38262430,2024,"Lancet (London, England)",2024-01-20,True,bronze,9887,0,other
+38265644,2024,The New England journal of medicine,2024-01-24,True,green,326,1,other
+38497706,2024,JAMA,2024-01-30,True,green,,1,mental
+38294972,2024,The New England journal of medicine,2024-01-31,True,green,16235,1,other
+38294973,2024,The New England journal of medicine,2024-01-31,False,closed,6785,1,musculoskeletal
+38294974,2024,The New England journal of medicine,2024-01-31,True,green,60,1,other
+38309280,2024,"Lancet (London, England)",2024-01-31,True,green,278,1,infection
+38310910,2024,"Lancet (London, England)",2024-02-01,True,hybrid,4878,0,other
+38330980,2024,"Lancet (London, England)",2024-02-05,False,closed,,0,other
+38324415,2024,JAMA,2024-02-07,True,green,1100,0,circulatory
+38324483,2024,The New England journal of medicine,2024-02-07,True,green,,1,digestive
+38324484,2024,The New England journal of medicine,2024-02-07,False,closed,255,1,dermatolog
+38325873,2024,BMJ (Clinical research ed.),2024-02-07,True,hybrid,585,0,mental
+38329148,2024,The New England journal of medicine,2024-02-08,False,closed,458,1,circulatory
+38329440,2024,JAMA,2024-02-08,True,green,1680,0,circulatory
+38342126,2024,"Lancet (London, England)",2024-02-08,False,closed,320,1,genitourinary
+38342128,2024,"Lancet (London, England)",2024-02-08,True,hybrid,,0,other
+38349371,2024,JAMA,2024-02-13,True,green,,0,other
+38364839,2024,"Lancet (London, England)",2024-02-13,True,hybrid,280,1,musculoskeletal
+38364841,2024,"Lancet (London, England)",2024-02-13,False,closed,,0,musculoskeletal
+38354138,2024,The New England journal of medicine,2024-02-14,True,bronze,,1,nervous
+38354139,2024,The New England journal of medicine,2024-02-14,True,green,1246,1,digestive
+38354140,2024,The New England journal of medicine,2024-02-14,True,green,,1,genitourinary
+38367643,2024,"Lancet (London, England)",2024-02-14,True,green,2409,0,digestive
+38368901,2024,"Lancet (London, England)",2024-02-15,True,bronze,2120,0,circulatory
+38363577,2024,JAMA,2024-02-16,True,green,,0,circulatory
+38381664,2024,The New England journal of medicine,2024-02-21,True,green,,1,other
+38381675,2024,The New England journal of medicine,2024-02-21,False,closed,,1,other
+38402886,2024,"Lancet (London, England)",2024-02-22,True,green,78,0,other
+38402887,2024,"Lancet (London, England)",2024-02-22,True,hybrid,,0,maternal
+38393328,2024,The New England journal of medicine,2024-02-23,True,green,140,1,other
+38407394,2024,The New England journal of medicine,2024-02-25,True,bronze,,1,other
+38416430,2024,The New England journal of medicine,2024-02-28,True,green,,1,neoplasm
+38446675,2024,The New England journal of medicine,2024-03-06,True,green,886,1,neoplasm
+38446792,2024,JAMA,2024-03-06,True,green,85,1,infection
+38461840,2024,"Lancet (London, England)",2024-03-07,True,hybrid,166,0,nervous
+38461841,2024,"Lancet (London, England)",2024-03-07,False,closed,1011,1,ophthalm
+38461843,2024,"Lancet (London, England)",2024-03-07,True,green,660,1,endocrine
+38461844,2024,"Lancet (London, England)",2024-03-07,False,closed,394,0,other
+38460161,2024,JAMA,2024-03-09,True,green,600,0,circulatory
+38484756,2024,"Lancet (London, England)",2024-03-11,True,bronze,753,0,infection
+38471724,2024,BMJ (Clinical research ed.),2024-03-12,True,bronze,635,0,maternal
+38490230,2024,"Lancet (London, England)",2024-03-12,True,green,222,1,neoplasm
+38477988,2024,The New England journal of medicine,2024-03-13,False,closed,3426,1,perinatal
+38497992,2024,JAMA,2024-03-18,True,green,,0,other
+38501214,2024,JAMA,2024-03-19,True,green,,0,infection
+38502074,2024,JAMA,2024-03-19,True,green,,0,digestive
+38507751,2024,The New England journal of medicine,2024-03-20,False,closed,426,1,neoplasm
+38521086,2024,"Lancet (London, England)",2024-03-20,False,closed,1060,1,neoplasm
+38530261,2024,JAMA,2024-03-26,True,green,,0,maternal
+38555928,2024,"Lancet (London, England)",2024-03-28,True,green,60,0,other
+38563835,2024,JAMA,2024-04-02,True,green,404,0,circulatory
+38568601,2024,JAMA,2024-04-03,True,green,,0,digestive
+38598572,2024,The New England journal of medicine,2024-04-03,False,closed,,1,nervous
+38598573,2024,The New England journal of medicine,2024-04-03,True,green,,1,infection
+38598574,2024,The New England journal of medicine,2024-04-03,True,green,,1,genitourinary
+38583454,2024,"Lancet (London, England)",2024-04-04,True,hybrid,,0,other
+38587233,2024,The New England journal of medicine,2024-04-06,True,green,616,1,circulatory
+38587237,2024,The New England journal of medicine,2024-04-06,True,green,3260,1,circulatory
+38587254,2024,The New England journal of medicine,2024-04-06,True,green,18219,1,circulatory
+38587239,2024,The New England journal of medicine,2024-04-07,False,closed,360,1,other
+38587241,2024,The New England journal of medicine,2024-04-07,False,closed,5020,1,circulatory
+38587247,2024,The New England journal of medicine,2024-04-07,True,green,66,1,digestive
+38587249,2024,The New England journal of medicine,2024-04-07,False,closed,154,1,other
+38587261,2024,The New England journal of medicine,2024-04-07,False,closed,716,1,other
+38599220,2024,"Lancet (London, England)",2024-04-07,False,closed,,1,circulatory
+38587822,2024,JAMA,2024-04-08,True,green,,1,other
+38587995,2024,The New England journal of medicine,2024-04-08,False,closed,1542,1,circulatory
+38588025,2024,The New England journal of medicine,2024-04-08,False,closed,1414,1,circulatory
+38604209,2024,"Lancet (London, England)",2024-04-08,True,hybrid,61,0,circulatory
+38604212,2024,"Lancet (London, England)",2024-04-08,False,closed,3505,0,circulatory
+38604213,2024,"Lancet (London, England)",2024-04-08,False,closed,803,0,circulatory
+38598794,2024,The New England journal of medicine,2024-04-10,True,bronze,257,1,neoplasm
+38598795,2024,The New England journal of medicine,2024-04-10,False,closed,300,1,other
+38808490,2024,BMJ (Clinical research ed.),2024-04-10,True,hybrid,,0,nervous
+38639723,2024,JAMA,2024-04-19,True,green,,0,genitourinary
+38639729,2024,JAMA,2024-04-19,True,green,,0,respiratory
+38657245,2024,The New England journal of medicine,2024-04-24,False,closed,532,1,maternal
+38669354,2024,The New England journal of medicine,2024-04-26,True,green,225,1,other
+38683596,2024,JAMA,2024-04-29,True,green,3020,0,neoplasm
+38697170,2024,"Lancet (London, England)",2024-04-29,True,hybrid,,0,other
+38692292,2024,The New England journal of medicine,2024-05-01,True,green,48,1,other
+38696203,2024,JAMA,2024-05-02,True,green,,0,mental
+38705160,2024,"Lancet (London, England)",2024-05-02,True,hybrid,292,1,neoplasm
+38704172,2024,"Lancet (London, England)",2024-05-04,True,hybrid,,0,other
+38709215,2024,The New England journal of medicine,2024-05-05,False,closed,,1,maternal
+38718358,2024,The New England journal of medicine,2024-05-08,False,closed,333,1,circulatory
+38722621,2024,JAMA,2024-05-09,True,green,245,0,neoplasm
+38735299,2024,"Lancet (London, England)",2024-05-09,True,hybrid,,0,other
+38739079,2024,The New England journal of medicine,2024-05-13,True,green,282,1,other
+38754454,2024,"Lancet (London, England)",2024-05-13,True,hybrid,2221,1,perinatal
+38744428,2024,JAMA,2024-05-14,True,bronze,,1,other
+38744430,2024,JAMA,2024-05-14,True,green,585,1,endocrine
+38749032,2024,The New England journal of medicine,2024-05-15,True,green,263,1,other
+38749033,2024,The New England journal of medicine,2024-05-15,True,green,,1,neoplasm
+38749550,2024,BMJ (Clinical research ed.),2024-05-15,True,hybrid,405,1,other
+38761811,2024,"Lancet (London, England)",2024-05-15,True,hybrid,201,1,other
+38752650,2024,The New England journal of medicine,2024-05-16,True,green,2404,1,circulatory
+38763153,2024,"Lancet (London, England)",2024-05-16,True,hybrid,762,1,neoplasm
+38763154,2024,"Lancet (London, England)",2024-05-16,True,hybrid,743,1,neoplasm
+38768626,2024,"Lancet (London, England)",2024-05-17,True,green,886,0,circulatory
+38762797,2024,JAMA,2024-05-19,True,green,,1,respiratory
+38762798,2024,JAMA,2024-05-19,True,green,447,1,infection
+38762800,2024,JAMA,2024-05-19,True,green,,0,respiratory
+38767248,2024,The New England journal of medicine,2024-05-19,False,closed,,1,respiratory
+38767614,2024,The New England journal of medicine,2024-05-20,False,closed,935,1,respiratory
+38782004,2024,"Lancet (London, England)",2024-05-20,,err:Expecting value: line 1 column 1 (char 0),40,0,digestive
+38776073,2024,JAMA,2024-05-22,True,green,262,0,musculoskeletal
+38795716,2024,"Lancet (London, England)",2024-05-22,True,green,509,1,other
+38795719,2024,"Lancet (London, England)",2024-05-22,True,green,,0,circulatory
+38785209,2024,The New England journal of medicine,2024-05-24,False,closed,,1,endocrine
+38804514,2024,The New England journal of medicine,2024-05-25,True,green,22,1,other
+38804517,2024,The New England journal of medicine,2024-05-28,False,closed,353,1,other
+38806195,2024,BMJ (Clinical research ed.),2024-05-28,True,hybrid,501,0,neoplasm
+38809174,2024,The New England journal of medicine,2024-05-29,False,closed,204,1,other
+38824941,2024,"Lancet (London, England)",2024-05-30,False,closed,425,0,neoplasm
+38819395,2024,The New England journal of medicine,2024-05-31,True,green,90,1,other
+38819658,2024,The New England journal of medicine,2024-05-31,True,green,136,1,other
+38819983,2024,JAMA,2024-05-31,True,green,,0,endocrine
+38820078,2024,The New England journal of medicine,2024-05-31,False,closed,201,1,neoplasm
+38820549,2024,JAMA,2024-05-31,True,green,,0,neoplasm
+38828933,2024,The New England journal of medicine,2024-06-01,False,closed,494,1,other
+38828955,2024,The New England journal of medicine,2024-06-01,True,green,,1,genitourinary
+38824442,2024,JAMA,2024-06-02,True,green,,0,neoplasm
+38828945,2024,The New England journal of medicine,2024-06-02,True,green,103,1,genitourinary
+38828946,2024,The New England journal of medicine,2024-06-02,False,closed,216,1,other
+38828951,2024,The New England journal of medicine,2024-06-02,False,closed,302,1,other
+38828984,2024,The New England journal of medicine,2024-06-02,True,green,423,1,neoplasm
+38832972,2024,The New England journal of medicine,2024-06-03,False,closed,446,1,other
+38843860,2024,"Lancet (London, England)",2024-06-03,True,green,123,1,neoplasm
+38848738,2024,"Lancet (London, England)",2024-06-04,True,hybrid,281,0,musculoskeletal
+38839101,2024,BMJ (Clinical research ed.),2024-06-05,True,hybrid,,0,infection
+38851203,2024,"Lancet (London, England)",2024-06-05,True,green,151,1,neoplasm
+38842520,2024,The New England journal of medicine,2024-06-06,True,green,24,1,digestive
+38842799,2024,JAMA,2024-06-06,True,green,,0,circulatory
+38852600,2024,"Lancet (London, England)",2024-06-06,True,green,,0,other
+38847460,2024,The New England journal of medicine,2024-06-07,True,green,,1,other
+38857611,2024,"Lancet (London, England)",2024-06-07,True,green,3154,0,circulatory
+38856224,2024,The New England journal of medicine,2024-06-08,False,closed,,1,digestive
+38857019,2024,JAMA,2024-06-10,True,bronze,,0,circulatory
+38876132,2024,"Lancet (London, England)",2024-06-11,True,hybrid,411,1,ophthalm
+38876133,2024,"Lancet (London, England)",2024-06-11,True,green,601,0,neoplasm
+38864155,2024,JAMA,2024-06-12,True,green,,0,infection
+38865168,2024,The New England journal of medicine,2024-06-12,True,green,,1,genitourinary
+38869091,2024,The New England journal of medicine,2024-06-13,True,green,1301,1,respiratory
+38880108,2024,"Lancet (London, England)",2024-06-13,True,green,,1,other
+38873723,2024,JAMA,2024-06-14,True,green,,0,other
+38875111,2024,The New England journal of medicine,2024-06-14,False,closed,4821,1,respiratory
+38884324,2024,The New England journal of medicine,2024-06-14,True,green,516,1,circulatory
+38884332,2024,The New England journal of medicine,2024-06-14,False,closed,707,1,circulatory
+38879261,2024,"Lancet (London, England)",2024-06-15,True,hybrid,354,0,digestive
+38884347,2024,The New England journal of medicine,2024-06-16,True,green,,1,other
+38884982,2024,JAMA,2024-06-17,True,green,4403,0,mental
+38886011,2024,BMJ (Clinical research ed.),2024-06-17,True,hybrid,717,0,digestive
+38897625,2024,BMJ (Clinical research ed.),2024-06-19,True,hybrid,,0,neoplasm
+38908392,2024,"Lancet (London, England)",2024-06-19,True,hybrid,,1,musculoskeletal
+38912654,2024,The New England journal of medicine,2024-06-21,True,green,,1,endocrine
+38924731,2024,The New England journal of medicine,2024-06-26,False,closed,,1,other
+38924732,2024,The New England journal of medicine,2024-06-26,True,green,211,1,other
+38924756,2024,The New England journal of medicine,2024-06-26,True,green,1074,1,other
+38925803,2024,BMJ (Clinical research ed.),2024-06-26,True,hybrid,4176,0,circulatory
+38944045,2024,"Lancet (London, England)",2024-06-26,True,green,,0,perinatal
+38945140,2024,"Lancet (London, England)",2024-06-27,False,closed,5631,0,circulatory
+38959480,2024,The New England journal of medicine,2024-07-03,True,green,502,1,neoplasm
+38971175,2024,"Lancet (London, England)",2024-07-03,True,hybrid,1500,1,neoplasm
+38991582,2024,"Lancet (London, England)",2024-07-08,False,closed,140,0,other
+38986549,2024,BMJ (Clinical research ed.),2024-07-10,True,hybrid,,0,nervous
+39018531,2024,The New England journal of medicine,2024-07-17,True,green,,1,digestive
+39018532,2024,The New England journal of medicine,2024-07-17,True,green,2736,1,infection
+39033766,2024,"Lancet (London, England)",2024-07-18,True,green,,1,dermatolog
+39033010,2024,"Lancet (London, England)",2024-07-20,True,hybrid,1575,1,other
+39037800,2024,JAMA,2024-07-22,True,green,977,1,digestive
+39037892,2024,JAMA,2024-07-22,True,green,1746,0,other
+39043397,2024,BMJ (Clinical research ed.),2024-07-23,True,hybrid,,0,circulatory
+39046157,2024,The New England journal of medicine,2024-07-24,False,closed,,1,infection
+39047240,2024,The New England journal of medicine,2024-07-24,True,green,,1,neoplasm
+39048132,2024,BMJ (Clinical research ed.),2024-07-24,True,hybrid,4647,0,respiratory
+39067461,2024,"Lancet (London, England)",2024-07-24,False,closed,1728,0,dermatolog
+39083780,2024,The New England journal of medicine,2024-07-31,False,closed,,,other
+39096924,2024,"Lancet (London, England)",2024-07-31,True,hybrid,,1,neoplasm
+39096929,2024,"Lancet (London, England)",2024-07-31,True,green,173,1,other
+39110436,2024,JAMA,2024-08-07,True,green,,0,other
+39141382,2024,JAMA,2024-08-14,True,green,,0,circulatory
+39153816,2024,"Lancet (London, England)",2024-08-17,True,green,935,0,ophthalm
+39153817,2024,"Lancet (London, England)",2024-08-17,True,green,229,1,circulatory
+39153818,2024,"Lancet (London, England)",2024-08-17,True,hybrid,,0,infection
+39158894,2024,JAMA,2024-08-19,True,green,1384,0,digestive
+39167806,2024,The New England journal of medicine,2024-08-21,False,closed,,1,other
+39167807,2024,The New England journal of medicine,2024-08-21,False,closed,374,1,neoplasm
+39212270,2024,JAMA,2024-08-30,True,green,,0,circulatory
+39213187,2024,The New England journal of medicine,2024-08-30,False,closed,3698,1,circulatory
+39213194,2024,The New England journal of medicine,2024-08-30,True,green,655,1,other
+39215620,2024,JAMA,2024-08-31,True,green,,0,circulatory
+39215972,2024,JAMA,2024-08-31,True,green,1690,0,circulatory
+39216092,2024,The New England journal of medicine,2024-08-31,True,green,505,1,circulatory
+39216093,2024,The New England journal of medicine,2024-08-31,False,closed,210,1,circulatory
+39216095,2024,The New England journal of medicine,2024-08-31,False,closed,455,1,circulatory
+39216096,2024,The New England journal of medicine,2024-08-31,True,green,858,1,circulatory
+39216976,2024,"Lancet (London, England)",2024-08-31,False,closed,457,0,other
+39225258,2024,The New England journal of medicine,2024-09-01,False,closed,,1,circulatory
+39225267,2024,The New England journal of medicine,2024-09-01,True,green,,1,circulatory
+39225274,2024,The New England journal of medicine,2024-09-01,True,green,1518,1,circulatory
+39225278,2024,The New England journal of medicine,2024-09-01,True,green,,1,circulatory
+39221629,2024,JAMA,2024-09-02,True,green,126,0,circulatory
+39225259,2024,The New England journal of medicine,2024-09-02,False,closed,,1,digestive
+39236727,2024,"Lancet (London, England)",2024-09-02,True,green,2272,0,circulatory
+39236729,2024,"Lancet (London, England)",2024-09-02,False,closed,803,0,circulatory
+39231342,2024,The New England journal of medicine,2024-09-04,False,closed,237,1,nervous
+39231343,2024,The New England journal of medicine,2024-09-04,True,green,514,1,circulatory
+39235816,2024,JAMA,2024-09-05,True,green,,0,other
+39248309,2024,The New England journal of medicine,2024-09-09,True,green,792,1,respiratory
+39254466,2024,The New England journal of medicine,2024-09-10,False,closed,241,1,other
+39254740,2024,The New England journal of medicine,2024-09-10,False,closed,928,1,endocrine
+39258838,2024,The New England journal of medicine,2024-09-10,True,green,82,1,endocrine
+39270686,2024,"Lancet (London, England)",2024-09-10,False,closed,893,1,endocrine
+39259563,2024,JAMA,2024-09-11,True,green,,0,neoplasm
+39260878,2024,BMJ (Clinical research ed.),2024-09-11,True,hybrid,150,0,ophthalm
+39264623,2024,JAMA,2024-09-12,True,green,1489,0,circulatory
+39268857,2024,The New England journal of medicine,2024-09-13,True,green,264,1,neoplasm
+39284329,2024,"Lancet (London, England)",2024-09-13,True,green,343,1,neoplasm
+39282905,2024,The New England journal of medicine,2024-09-14,False,closed,574,1,neoplasm
+39282907,2024,The New England journal of medicine,2024-09-14,True,green,187,1,neoplasm
+39282896,2024,The New England journal of medicine,2024-09-15,True,green,,1,neoplasm
+39282902,2024,The New England journal of medicine,2024-09-15,True,green,702,1,neoplasm
+39282910,2024,The New England journal of medicine,2024-09-15,True,green,533,1,neoplasm
+39293462,2024,"Lancet (London, England)",2024-09-15,True,green,,1,neoplasm
+39282913,2024,The New England journal of medicine,2024-09-16,True,green,,1,neoplasm
+39283649,2024,JAMA,2024-09-16,True,green,,0,respiratory
+39284610,2024,BMJ (Clinical research ed.),2024-09-16,True,hybrid,603,0,perinatal
+39292927,2024,The New England journal of medicine,2024-09-18,False,closed,241,1,other
+39292928,2024,The New England journal of medicine,2024-09-18,True,green,144,1,other
+39306468,2024,"Lancet (London, England)",2024-09-21,True,bronze,94,0,digestive
+39374319,2024,JAMA,2024-09-23,True,green,300,0,circulatory
+39320879,2024,JAMA,2024-09-25,True,green,686,0,nervous
+39321361,2024,The New England journal of medicine,2024-09-25,False,closed,,1,respiratory
+39321363,2024,The New England journal of medicine,2024-09-25,False,closed,135,1,digestive
+39322237,2024,BMJ (Clinical research ed.),2024-09-25,True,hybrid,376,0,nervous
+39330966,2024,The New England journal of medicine,2024-09-26,True,green,,1,other
+39348147,2024,JAMA,2024-09-30,True,green,,0,neoplasm
+39589370,2024,The New England journal of medicine,2024-10-02,True,green,,1,neoplasm
+39361311,2024,JAMA,2024-10-03,True,green,2595,0,other
+39368841,2024,"Lancet (London, England)",2024-10-05,False,closed,,0,other
+39382222,2024,JAMA,2024-10-09,True,green,,0,other
+39382234,2024,JAMA,2024-10-09,True,green,343,0,circulatory
+39382241,2024,JAMA,2024-10-09,True,green,,0,nervous
+39382244,2024,JAMA,2024-10-09,True,green,,0,other
+39383454,2024,The New England journal of medicine,2024-10-09,True,bronze,,1,other
+39392741,2024,JAMA,2024-10-11,True,green,,0,infection
+39396350,2024,"Lancet (London, England)",2024-10-12,True,hybrid,,0,nervous
+39419054,2024,"Lancet (London, England)",2024-10-14,True,hybrid,250,0,neoplasm
+39406449,2024,BMJ (Clinical research ed.),2024-10-15,True,hybrid,412,0,endocrine
+39413375,2024,The New England journal of medicine,2024-10-16,True,green,,1,neoplasm
+39413377,2024,The New England journal of medicine,2024-10-16,True,green,874,1,neoplasm
+39426385,2024,"Lancet (London, England)",2024-10-16,False,closed,,1,neoplasm
+39426836,2024,"Lancet (London, England)",2024-10-19,True,green,,0,circulatory
+39432296,2024,JAMA,2024-10-21,True,green,,1,other
+39442958,2024,BMJ (Clinical research ed.),2024-10-23,True,hybrid,170,0,neoplasm
+39491870,2024,"Lancet (London, England)",2024-10-23,True,hybrid,3648,0,circulatory
+39445704,2024,The New England journal of medicine,2024-10-24,True,green,,1,other
+39453772,2024,The New England journal of medicine,2024-10-25,True,green,,1,genitourinary
+39454050,2024,JAMA,2024-10-25,True,green,4003,1,genitourinary
+39460694,2024,The New England journal of medicine,2024-10-25,True,green,340,1,genitourinary
+39461792,2024,"Lancet (London, England)",2024-10-26,True,hybrid,7580,0,maternal
+39466903,2024,The New England journal of medicine,2024-10-28,False,closed,901,1,circulatory
+39481425,2024,"Lancet (London, England)",2024-10-28,False,closed,2399,0,circulatory
+39475399,2024,The New England journal of medicine,2024-10-30,False,closed,267,1,circulatory
+39476339,2024,The New England journal of medicine,2024-10-30,False,closed,407,1,endocrine
+39476340,2024,The New England journal of medicine,2024-10-30,False,closed,161,1,neoplasm
+39476341,2024,The New England journal of medicine,2024-10-30,True,bronze,109,1,musculoskeletal
+39488224,2024,"Lancet (London, England)",2024-10-30,True,green,2000,0,circulatory
+39488229,2024,"Lancet (London, England)",2024-10-30,True,bronze,,0,nervous
+39480216,2024,The New England journal of medicine,2024-10-31,True,green,6082,1,circulatory
+39480221,2024,The New England journal of medicine,2024-10-31,True,green,,1,circulatory
+39489149,2024,JAMA,2024-11-03,True,green,,0,endocrine
+39504520,2024,The New England journal of medicine,2024-11-06,True,green,1504,1,other
+39527075,2024,JAMA,2024-11-11,True,green,,0,maternal
+39547249,2024,"Lancet (London, England)",2024-11-12,True,green,,0,other
+39547252,2024,"Lancet (London, England)",2024-11-12,True,bronze,143,1,neoplasm
+39535768,2024,JAMA,2024-11-13,True,green,445,0,neoplasm
+39541094,2024,The New England journal of medicine,2024-11-14,True,green,135,1,other
+39550172,2024,"Lancet (London, England)",2024-11-16,True,green,274,1,neoplasm
+39555820,2024,The New England journal of medicine,2024-11-16,False,closed,416,1,other
+39555822,2024,The New England journal of medicine,2024-11-16,True,green,803,1,circulatory
+39555826,2024,The New England journal of medicine,2024-11-16,False,closed,364,1,circulatory
+39555827,2024,The New England journal of medicine,2024-11-16,False,closed,,1,endocrine
+39555814,2024,The New England journal of medicine,2024-11-17,True,green,7062,1,circulatory
+39555823,2024,The New England journal of medicine,2024-11-17,True,green,7062,1,circulatory
+39556769,2024,JAMA,2024-11-18,True,green,,0,other
+39557487,2024,BMJ (Clinical research ed.),2024-11-18,True,hybrid,227,0,endocrine
+39565030,2024,The New England journal of medicine,2024-11-20,False,closed,3608,1,infection
+39565980,2024,The New England journal of medicine,2024-11-20,False,closed,,1,other
+39565988,2024,The New England journal of medicine,2024-11-20,False,closed,197,1,other
+39565989,2024,The New England journal of medicine,2024-11-20,True,green,,1,other
+39565990,2024,The New England journal of medicine,2024-11-20,True,green,,1,digestive
+39579782,2024,"Lancet (London, England)",2024-11-20,False,closed,165,1,circulatory
+39581202,2024,"Lancet (London, England)",2024-11-21,True,green,1150,1,digestive
+39580202,2024,"Lancet (London, England)",2024-11-23,False,closed,1173,1,neoplasm
+39602624,2024,The New England journal of medicine,2024-11-27,False,closed,,1,infection
+39602629,2024,The New England journal of medicine,2024-11-27,True,green,,1,other
+39602630,2024,The New England journal of medicine,2024-11-27,False,closed,303,1,neoplasm
+39626899,2024,BMJ (Clinical research ed.),2024-12-03,True,hybrid,,0,circulatory
+39644913,2024,"Lancet (London, England)",2024-12-04,True,green,172,0,circulatory
+39774313,2024,The New England journal of medicine,2024-12-04,True,green,,1,digestive
+39651791,2024,The New England journal of medicine,2024-12-07,True,green,,1,neoplasm
+39652675,2024,The New England journal of medicine,2024-12-09,False,closed,,1,other
+39660834,2024,The New England journal of medicine,2024-12-11,True,green,874,1,neoplasm
+39665649,2024,The New England journal of medicine,2024-12-12,False,closed,525,1,neoplasm
+39681397,2024,BMJ (Clinical research ed.),2024-12-16,True,hybrid,,0,other
+39689944,2024,BMJ (Clinical research ed.),2024-12-17,True,hybrid,173,0,musculoskeletal
+39706209,2024,"Lancet (London, England)",2024-12-17,True,green,,1,digestive
+39693541,2024,The New England journal of medicine,2024-12-18,False,closed,,1,infection
+39693542,2024,The New England journal of medicine,2024-12-18,True,green,,1,infection
+39709979,2024,"Lancet (London, England)",2024-12-19,True,green,,1,other
+30699301,2019,The New England journal of medicine,2019-01-30,True,bronze,19578,1,other
+31166681,2019,The New England journal of medicine,2019-06-04,False,closed,,1,other
+31483964,2019,The New England journal of medicine,2019-09-04,True,bronze,26,1,other
+31593262,2019,JAMA,2019-10-08,True,bronze,,0,other
+31804680,2019,JAMA,2019-12-05,True,bronze,330,0,neoplasm
+31886828,2019,JAMA,2019-12-30,True,bronze,190,0,perinatal
+38477987,2024,The New England journal of medicine,2024-03-13,True,green,,1,other
+38869931,2024,The New England journal of medicine,2024-06-13,False,closed,742,1,nervous
+39172446,2024,JAMA,2024-08-22,True,green,200,0,other
+39466640,2024,JAMA,2024-10-28,True,green,,0,circulatory
+39540799,2024,JAMA,2024-11-14,True,green,,0,digestive
+39556379,2024,JAMA,2024-11-18,True,green,498,0,respiratory
+39556768,2024,JAMA,2024-11-18,True,green,,0,other
+39602173,2024,JAMA,2024-11-27,True,green,,0,other
+39602290,2024,JAMA,2024-11-27,True,green,590,0,other
+39616603,2024,JAMA,2024-12-01,True,green,561,0,infection
+39621340,2024,JAMA,2024-12-02,True,green,,1,other
+39652885,2024,JAMA,2024-12-09,True,green,918,0,infection
+39655786,2024,The New England journal of medicine,2024-12-09,False,closed,742,1,other
+39657224,2024,JAMA,2024-12-10,True,green,,0,other
+39657981,2024,JAMA,2024-12-10,True,green,,0,respiratory
+39658862,2024,JAMA,2024-12-10,True,green,,1,infection
+39665585,2024,JAMA,2024-12-12,True,green,,0,neoplasm
+39671272,2024,JAMA,2024-12-13,True,green,,0,neoplasm

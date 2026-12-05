@@ -1,0 +1,1334 @@
+==== 主分析（未调整）====
+2019: n=342, >=1篇=48.5%, 篇数均值=1.68 中位=0, 首篇天数中位=198 
+2024: n=344, >=1篇=57.8%, 篇数均值=2.32 中位=1, 首篇天数中位=165 
+      
+         0   1   2   3   4   5   6
+  2019 176  75  30  23   8   5  25
+  2024 145  61  32  28  15  17  46 
+Call: survfit(formula = Surv(event_time, has) ~ cohort, data = tr)
+
+                cohort=2019 
+ time n.risk n.event survival std.err lower 95% CI upper 95% CI
+   90    322      20    0.942  0.0127        0.917        0.967
+  180    264      58    0.772  0.0227        0.729        0.818
+  365    177      88    0.515  0.0270        0.464        0.570
+
+                cohort=2024 
+ time n.risk n.event survival std.err lower 95% CI upper 95% CI
+   90    305      41    0.881  0.0175        0.847        0.916
+  180    237      68    0.683  0.0251        0.636        0.734
+  365    145      90    0.422  0.0266        0.372        0.477
+ 
+Call:
+coxph(formula = Surv(event_time, has) ~ cohort + strata(journal), 
+    data = tr)
+
+  n= 686, number of events= 365 
+
+             coef exp(coef) se(coef)     z Pr(>|z|)   
+cohort2024 0.3259    1.3853   0.1054 3.092  0.00198 **
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+           exp(coef) exp(-coef) lower .95 upper .95
+cohort2024     1.385     0.7219     1.127     1.703
+
+Concordance= 0.549  (se = 0.014 )
+Likelihood ratio test= 9.62  on 1 df,   p=0.002
+Wald test            = 9.56  on 1 df,   p=0.002
+Score (logrank) test = 9.65  on 1 df,   p=0.002
+ 
+       chisq df     p
+cohort   3.5  1 0.061
+GLOBAL   3.5  1 0.061 
+HR(2024 vs 2019) = 1.39 (1.13-1.70) 
+RMST 2019 = 284.3 天 
+RMST 2024 = 253.4 天 
+                                             Estimate Std. Error   z value
+(Intercept)                                -0.5597769  0.3116481 -1.796183
+cohort2024                                  0.3018894  0.1250954  2.413273
+journalJAMA                                 0.6599093  0.3311587  1.992728
+journalLancet (London, England)             0.8168983  0.3259614  2.506120
+journalThe New England journal of medicine  1.4461420  0.3161150  4.574734
+                                               Pr(>|z|)
+(Intercept)                                7.246549e-02
+cohort2024                                 1.580998e-02
+journalJAMA                                4.629122e-02
+journalLancet (London, England)            1.220642e-02
+journalThe New England journal of medicine 4.768247e-06 
+Rate ratio(2024 vs 2019) = 1.35 
+2019 >=1: 166/342 = 48.5% (95CI 43.1-54.0) 
+2024 >=1: 199/344 = 57.8% (95CI 52.4-63.1) 
+             Estimate Std. Error   z value     Pr(>|z|)
+(Intercept) -1.534123  0.1091558 -14.05443 7.236383e-45
+cohort2024   1.662278  0.1302092  12.76621 2.531987e-37 
+注册比例 logit差(2024-2019)=1.662 
+      
+         0   1
+  2019 473 102
+  2024 373 424 
+      
+          Acta anaesthesiologica Scandinavica Acta cardiologica
+  2019  2                                   0                 1
+  2024  0                                   1                 0
+      
+       Acta neurochirurgica Acta paediatrica (Oslo, Norway : 1992)
+  2019                    0                                      0
+  2024                    9                                      1
+      
+       Actas dermo-sifiliograficas Addiction (Abingdon, England)
+  2019                           0                             0
+  2024                           1                             1
+      
+       Advances in experimental medicine and biology Advances in therapy Aging
+  2019                                             1                   2     1
+  2024                                             0                   0     0
+      
+       Aging clinical and experimental research AIDS (London, England)
+  2019                                        1                      0
+  2024                                        1                      2
+      
+       AJNR. American journal of neuroradiology
+  2019                                        0
+  2024                                        3
+      
+       Alimentary pharmacology & therapeutics
+  2019                                      0
+  2024                                      6
+      
+       Allergy, asthma, and clinical immunology : official journal of the Canadian Society of Allergy and Clinical Immunology
+  2019                                                                                                                      0
+  2024                                                                                                                      1
+      
+       American heart journal
+  2019                      3
+  2024                      0
+      
+       American heart journal plus : cardiology research and practice
+  2019                                                              0
+  2024                                                              2
+      
+       American journal of cancer research
+  2019                                   0
+  2024                                   1
+      
+       American journal of cardiovascular drugs : drugs, devices, and other interventions
+  2019                                                                                  3
+  2024                                                                                  5
+      
+       American journal of clinical oncology American journal of hematology
+  2019                                     2                              0
+  2024                                     1                              4
+      
+       American journal of hypertension
+  2019                                0
+  2024                                1
+      
+       American journal of kidney diseases : the official journal of the National Kidney Foundation
+  2019                                                                                            0
+  2024                                                                                            1
+      
+       American journal of obstetrics & gynecology MFM
+  2019                                               1
+  2024                                               0
+      
+       American journal of perinatology
+  2019                                3
+  2024                                0
+      
+       American journal of preventive cardiology
+  2019                                         0
+  2024                                         2
+      
+       American journal of respiratory and critical care medicine
+  2019                                                          0
+  2024                                                          2
+      
+       American journal of surgery American journal of therapeutics
+  2019                           0                                0
+  2024                           1                               16
+      
+       American Journal of Therapeutics
+  2019                                0
+  2024                                1
+      
+       Anaesthesia, critical care & pain medicine Anesthesiology Angiology
+  2019                                          0              1         1
+  2024                                          1              0         0
+      
+       Annals of clinical and translational neurology
+  2019                                              0
+  2024                                              2
+      
+       Annals of gastroenterology Annals of internal medicine
+  2019                          0                           1
+  2024                          1                           1
+      
+       Annals of medicine Annals of medicine and surgery (2012)
+  2019                  0                                     0
+  2024                  1                                     7
+      
+       Annals of neurology
+  2019                   0
+  2024                   1
+      
+       Annals of oncology : official journal of the European Society for Medical Oncology
+  2019                                                                                  1
+  2024                                                                                  0
+      
+       Annals of palliative medicine Annals of surgery
+  2019                             1                 1
+  2024                             0                 0
+      
+       Annals of surgical oncology Annals of the American Thoracic Society
+  2019                           1                                       0
+  2024                           0                                       1
+      
+       Antibiotics (Basel, Switzerland) Anticancer research
+  2019                                2                   1
+  2024                                0                   0
+      
+       Antimicrobial stewardship & healthcare epidemiology : ASHE
+  2019                                                          0
+  2024                                                          2
+      
+       Archives of dermatological research
+  2019                                   0
+  2024                                   3
+      
+       Archives of disease in childhood. Fetal and neonatal edition
+  2019                                                            1
+  2024                                                            0
+      
+       Archives of gynecology and obstetrics
+  2019                                     1
+  2024                                     0
+      
+       Archives of medical sciences. Atherosclerotic diseases
+  2019                                                      0
+  2024                                                      1
+      
+       Archives of orthopaedic and trauma surgery
+  2019                                          1
+  2024                                          0
+      
+       Arquivos brasileiros de cardiologia Arthritis research & therapy
+  2019                                   0                            1
+  2024                                   1                            0
+      
+       Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association
+  2019                                                                                                                                                                                1
+  2024                                                                                                                                                                                0
+      
+       ASAIO journal (American Society for Artificial Internal Organs : 1992)
+  2019                                                                      0
+  2024                                                                      1
+      
+       Atherosclerosis Autoimmunity reviews Biologics
+  2019               0                    1         0
+  2024               1                    1         1
+      
+       BioMed research international Biomedicines Bioscience reports BJA open
+  2019                             1            0                  3        0
+  2024                             0            1                  0        1
+      
+       BJOG : an international journal of obstetrics and gynaecology
+  2019                                                             3
+  2024                                                             0
+      
+       BJUI compass Bladder cancer (Amsterdam, Netherlands) Blood advances
+  2019            0                                       0              0
+  2024            1                                       2              1
+      
+       Blood cancer journal BMC cancer BMC cardiovascular disorders
+  2019                    0          1                            1
+  2024                    1          2                            2
+      
+       BMC neurology BMJ (Clinical research ed.) BMJ evidence-based medicine
+  2019             1                           0                           0
+  2024             0                           1                           1
+      
+       BMJ global health BMJ sexual & reproductive health Brachytherapy
+  2019                 0                                2             2
+  2024                 1                                0             0
+      
+       Brain and behavior Brain sciences Breast (Edinburgh, Scotland)
+  2019                  4              0                            0
+  2024                  1              1                            2
+      
+       British journal of anaesthesia
+  2019                              1
+  2024                              2
+      
+       British journal of hospital medicine (London, England : 2005)
+  2019                                                             0
+  2024                                                             1
+      
+       Canadian family physician Medecin de famille canadien
+  2019                                                     1
+  2024                                                     0
+      
+       Cancer immunology, immunotherapy : CII Cancer investigation
+  2019                                      0                    1
+  2024                                      1                    0
+      
+       Cancer letters Cancer medicine Cancer treatment reviews Cancers
+  2019              0               1                        4       6
+  2024              1               1                        6       4
+      
+       Cardiology in review Cardiopulmonary Physical Therapy Journal
+  2019                    0                                        0
+  2024                   13                                        1
+      
+       Cardiovascular diabetology Cardiovascular diagnosis and therapy
+  2019                          2                                    0
+  2024                          2                                    1
+      
+       Cardiovascular drugs and therapy
+  2019                                1
+  2024                                2
+      
+       Cardiovascular endocrinology & metabolism
+  2019                                         1
+  2024                                         2
+      
+       Cardiovascular intervention and therapeutics
+  2019                                            0
+  2024                                            1
+      
+       Cardiovascular revascularization medicine : including molecular interventions
+  2019                                                                            13
+  2024                                                                             8
+      
+       Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions
+  2019                                                                                                                          8
+  2024                                                                                                                          8
+      
+       Chest Chinese neurosurgical journal Circulation
+  2019     2                             1           4
+  2024     1                             0           2
+      
+       Circulation. Arrhythmia and electrophysiology
+  2019                                             1
+  2024                                             0
+      
+       Circulation. Cardiovascular interventions
+  2019                                         0
+  2024                                         1
+      
+       Circulation. Cardiovascular quality and outcomes
+  2019                                                1
+  2024                                                0
+      
+       Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico
+  2019                                                                                                                                                       1
+  2024                                                                                                                                                       1
+      
+       Clinical and applied thrombosis/hemostasis : official journal of the International Academy of Clinical and Applied Thrombosis/Hemostasis
+  2019                                                                                                                                        0
+  2024                                                                                                                                        5
+      
+       Clinical and translational radiation oncology Clinical cardiology
+  2019                                             0                   2
+  2024                                             1                   5
+      
+       Clinical drug investigation Clinical epidemiology
+  2019                           3                     1
+  2024                           4                     0
+      
+       Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association
+  2019                                                                                                                                 4
+  2024                                                                                                                                 4
+      
+       Clinical genitourinary cancer
+  2019                             7
+  2024                             1
+      
+       Clinical infectious diseases : an official publication of the Infectious Diseases Society of America
+  2019                                                                                                    2
+  2024                                                                                                    1
+      
+       Clinical journal of the American Society of Nephrology : CJASN
+  2019                                                              0
+  2024                                                              3
+      
+       Clinical kidney journal Clinical lung cancer
+  2019                       0                    2
+  2024                       1                    1
+      
+       Clinical lymphoma, myeloma & leukemia
+  2019                                     1
+  2024                                     1
+      
+       Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases
+  2019                                                                                                                                       0
+  2024                                                                                                                                       1
+      
+       Clinical neurology and neurosurgery
+  2019                                   2
+  2024                                   3
+      
+       Clinical oncology (Royal College of Radiologists (Great Britain))
+  2019                                                                 0
+  2024                                                                 1
+      
+       Clinical pharmacology and therapeutics
+  2019                                      1
+  2024                                      0
+      
+       Clinical research in cardiology : official journal of the German Cardiac Society
+  2019                                                                                3
+  2024                                                                                2
+      
+       CNS drugs Cochrane Database of Systematic Reviews
+  2019         3                                       1
+  2024         0                                       0
+      
+       Coronary artery disease Critical care (London, England)
+  2019                       3                               4
+  2024                       3                               5
+      
+       Critical care medicine Critical pathways in cardiology
+  2019                      2                               0
+  2024                      3                               1
+      
+       Critical reviews in oncology/hematology Cureus
+  2019                                       6      2
+  2024                                       3     24
+      
+       Current atherosclerosis reports Current infectious disease reports
+  2019                               1                                  1
+  2024                               0                                  0
+      
+       Current medical research and opinion Current neuropharmacology
+  2019                                    1                         1
+  2024                                    0                         0
+      
+       Current oncology (Toronto, Ont.) Current problems in cancer
+  2019                                0                          1
+  2024                                3                          0
+      
+       Current problems in cardiology Current problems in surgery
+  2019                              1                           0
+  2024                              7                           1
+      
+       Current therapeutic research, clinical and experimental
+  2019                                                       1
+  2024                                                       0
+      
+       Diabetes & metabolic syndrome Diabetes & metabolism
+  2019                             4                     2
+  2024                             0                     0
+      
+       Diabetes & vascular disease research Diabetes care
+  2019                                    1             0
+  2024                                    0             1
+      
+       Diabetes research and clinical practice
+  2019                                       2
+  2024                                       1
+      
+       Diabetes therapy : research, treatment and education of diabetes and related disorders
+  2019                                                                                      3
+  2024                                                                                      1
+      
+       Diabetes, obesity & metabolism Diabetes/metabolism research and reviews
+  2019                             13                                        2
+  2024                             11                                        0
+      
+       Diabetology & metabolic syndrome Diagnostics (Basel, Switzerland)
+  2019                                0                                0
+  2024                                1                                4
+      
+       Digestive diseases and sciences Diseases (Basel, Switzerland)
+  2019                               1                             0
+  2024                               1                             2
+      
+       Drug design, development and therapy Drug safety Drugs EClinicalMedicine
+  2019                                    1           1     0                 0
+  2024                                    1           0     1                 8
+      
+       Endocrine Endocrine and Metabolic Science
+  2019         3                               0
+  2024         0                               2
+      
+       Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists
+  2019                                                                                                                                        0
+  2024                                                                                                                                        5
+      
+       Endocrine research Endocrinology, diabetes & metabolism
+  2019                  0                                    0
+  2024                  1                                    4
+      
+       Epilepsy & behavior : E&B ESMO open
+  2019                         2         1
+  2024                         0         5
+      
+       EuroIntervention : journal of EuroPCR in collaboration with the Working Group on Interventional Cardiology of the European Society of Cardiology
+  2019                                                                                                                                                2
+  2024                                                                                                                                                0
+      
+       Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology
+  2019                                                                                                                                                                                                                   3
+  2024                                                                                                                                                                                                                   0
+      
+       European clinical respiratory journal European heart journal
+  2019                                     0                      8
+  2024                                     1                      6
+      
+       European heart journal open
+  2019                           0
+  2024                           1
+      
+       European heart journal. Cardiovascular pharmacotherapy
+  2019                                                     14
+  2024                                                      2
+      
+       European heart journal. Quality of care & clinical outcomes
+  2019                                                           2
+  2024                                                           0
+      
+       European journal of cancer (Oxford, England : 1990)
+  2019                                                   0
+  2024                                                   1
+      
+       European journal of cardio-thoracic surgery : official journal of the European Association for Cardio-thoracic Surgery
+  2019                                                                                                                      1
+  2024                                                                                                                      0
+      
+       European journal of clinical investigation
+  2019                                          0
+  2024                                          2
+      
+       European journal of clinical pharmacology
+  2019                                         0
+  2024                                         3
+      
+       European journal of emergency medicine : official journal of the European Society for Emergency Medicine
+  2019                                                                                                        0
+  2024                                                                                                        2
+      
+       European journal of gastroenterology & hepatology
+  2019                                                 1
+  2024                                                 2
+      
+       European journal of haematology European journal of heart failure
+  2019                               4                                 1
+  2024                               0                                 0
+      
+       European journal of internal medicine
+  2019                                     4
+  2024                                     1
+      
+       European journal of medical research
+  2019                                    0
+  2024                                    3
+      
+       European journal of obstetrics, gynecology, and reproductive biology
+  2019                                                                    0
+  2024                                                                    2
+      
+       European journal of pediatrics European journal of preventive cardiology
+  2019                              1                                         7
+  2024                              1                                         8
+      
+       European journal of surgical oncology : the journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology
+  2019                                                                                                                                                 1
+  2024                                                                                                                                                 2
+      
+       European stroke journal European urology European urology oncology
+  2019                       0                2                         2
+  2024                       1                1                         2
+      
+       European urology open science Expert opinion on drug safety
+  2019                             0                             1
+  2024                             1                             1
+      
+       Expert review of anticancer therapy
+  2019                                   0
+  2024                                   1
+      
+       Expert review of cardiovascular therapy
+  2019                                       1
+  2024                                       1
+      
+       Expert review of clinical pharmacology
+  2019                                      3
+  2024                                      0
+      
+       Expert review of gastroenterology & hepatology
+  2019                                              1
+  2024                                              0
+      
+       Expert review of molecular diagnostics
+  2019                                      3
+  2024                                      0
+      
+       Expert review of respiratory medicine
+  2019                                     0
+  2024                                     1
+      
+       Exploration of targeted anti-tumor therapy Farmacja Polska
+  2019                                          0               1
+  2024                                          1               0
+      
+       Fertility and sterility Frontiers in cardiovascular medicine
+  2019                       1                                    0
+  2024                       0                                    4
+      
+       Frontiers in cell and developmental biology Frontiers in immunology
+  2019                                           0                       0
+  2024                                           1                      10
+      
+       Frontiers in medicine Frontiers in neurology Frontiers in oncology
+  2019                     0                      2                    11
+  2024                     4                      1                     5
+      
+       Frontiers in pharmacology Future cardiology
+  2019                         9                 1
+  2024                         3                 0
+      
+       Future oncology (London, England) Gastroenterology
+  2019                                 5                2
+  2024                                 0                2
+      
+       Gastroenterology Insights General thoracic and cardiovascular surgery
+  2019                         0                                           0
+  2024                         1                                           1
+      
+       Global medical genetics Gynecologic oncology Haematologica Headache
+  2019                       0                    0             1        2
+  2024                       1                    1             0        0
+      
+       Heart (British Cardiac Society)
+  2019                               1
+  2024                               0
+      
+       Heart & lung : the journal of critical care Heart failure reviews
+  2019                                           0                     0
+  2024                                           1                     2
+      
+       Heart Lung and Circulation Heart rhythm
+  2019                          2            1
+  2024                          0            5
+      
+       Heart Vessels and Transplantation Helicobacter
+  2019                                 0            0
+  2024                                 1            1
+      
+       Hellenic journal of cardiology : HJC = Hellenike kardiologike epitheorese
+  2019                                                                         0
+  2024                                                                         1
+      
+       Hematology (Amsterdam, Netherlands) Hepatology (Baltimore, Md.)
+  2019                                   1                           0
+  2024                                   0                           3
+      
+       HPB : the official journal of the International Hepato Pancreato Biliary Association
+  2019                                                                                    0
+  2024                                                                                    1
+      
+       Hypertension (Dallas, Tex. : 1979)
+  2019                                  1
+  2024                                  1
+      
+       Hypertension research : official journal of the Japanese Society of Hypertension
+  2019                                                                                0
+  2024                                                                                4
+      
+       Immunological investigations Immunotherapy In vivo (Athens, Greece)
+  2019                            1             1                        1
+  2024                            0             0                        0
+      
+       Indian Journal of Cardiology
+  2019                            0
+  2024                            1
+      
+       Indian journal of endocrinology and metabolism
+  2019                                              0
+  2024                                              1
+      
+       Indian journal of hematology & blood transfusion : an official journal of Indian Society of Hematology and Blood Transfusion
+  2019                                                                                                                            0
+  2024                                                                                                                            1
+      
+       Indian Journal of Surgery
+  2019                         0
+  2024                         1
+      
+       Indian journal of urology : IJU : journal of the Urological Society of India
+  2019                                                                            0
+  2024                                                                            1
+      
+       Indian pacing and electrophysiology journal
+  2019                                           0
+  2024                                           1
+      
+       Indus journal of bioscience research. Inflammatory bowel diseases
+  2019                                     0                           1
+  2024                                     1                           0
+      
+       Inflammatory intestinal diseases Inflammopharmacology
+  2019                                0                    0
+  2024                                1                    3
+      
+       Influenza and other respiratory viruses Intensive care medicine
+  2019                                       1                       0
+  2024                                       0                       3
+      
+       Internal and emergency medicine
+  2019                               1
+  2024                               0
+      
+       International ACM SIGGROUP Conference on Supporting Group Work (GROUP)
+  2019                                                                      0
+  2024                                                                      1
+      
+       International forum of allergy & rhinology
+  2019                                          1
+  2024                                          0
+      
+       International immunopharmacology
+  2019                                1
+  2024                                0
+      
+       International journal of antimicrobial agents
+  2019                                             0
+  2024                                             1
+      
+       International journal of cancer International journal of cardiology
+  2019                               1                                   5
+  2024                               0                                   7
+      
+       International journal of cardiology. Heart & vasculature
+  2019                                                        3
+  2024                                                        6
+      
+       International journal of clinical pharmacy
+  2019                                          0
+  2024                                          2
+      
+       International Journal of Critical Care and Emergency Medicine
+  2019                                                             1
+  2024                                                             0
+      
+       International journal of emergency medicine
+  2019                                           0
+  2024                                           2
+      
+       International journal of environmental research and public health
+  2019                                                                 1
+  2024                                                                 0
+      
+       International journal of gynecological cancer : official journal of the International Gynecological Cancer Society
+  2019                                                                                                                  3
+  2024                                                                                                                  1
+      
+       International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases
+  2019                                                                                                                               1
+  2024                                                                                                                               0
+      
+       International journal of molecular sciences
+  2019                                           3
+  2024                                           2
+      
+       International journal of nursing studies
+  2019                                        1
+  2024                                        0
+      
+       International journal of obesity (2005)
+  2019                                       0
+  2024                                       2
+      
+       International journal of orthopaedic and trauma nursing
+  2019                                                       0
+  2024                                                       1
+      
+       International journal of radiation oncology, biology, physics
+  2019                                                             1
+  2024                                                             1
+      
+       International Journal Of Scientific Advances
+  2019                                            0
+  2024                                            1
+      
+       International journal of surgery (London, England)
+  2019                                                  1
+  2024                                                  6
+      
+       International urology and nephrology
+  2019                                    0
+  2024                                    1
+      
+       Interventional neuroradiology : journal of peritherapeutic neuroradiology, surgical procedures and related neurosciences
+  2019                                                                                                                        0
+  2024                                                                                                                        1
+      
+       JACC. Advances JACC. Cardiovascular interventions
+  2019              0                                  1
+  2024              2                                  0
+      
+       JACC. Clinical electrophysiology JACC. Heart failure JAMA
+  2019                                0                   0    0
+  2024                                1                   1    1
+      
+       JAMA cardiology JAMA dermatology JAMA internal medicine
+  2019               6                1                      0
+  2024               1                0                      1
+      
+       JAMA network open JAMA oncology JAMA ophthalmology
+  2019                 5             1                  1
+  2024                 3             0                  0
+      
+       JGH open : an open access journal of gastroenterology and hepatology
+  2019                                                                    0
+  2024                                                                    1
+      
+       Journal for immunotherapy of cancer
+  2019                                   1
+  2024                                   0
+      
+       Journal of Advanced Trends in Medical Research Journal of arrhythmia
+  2019                                              0                     2
+  2024                                              1                     0
+      
+       Journal of breast cancer Journal of Cancer
+  2019                        2                 0
+  2024                        0                 1
+      
+       Journal of cancer research and therapeutics Journal of Cancer Sciences
+  2019                                           1                          1
+  2024                                           0                          0
+      
+       Journal of cardiac failure Journal of Cardiac Surgery
+  2019                          0                          0
+  2024                          3                          1
+      
+       Journal of cardiothoracic and vascular anesthesia
+  2019                                                 0
+  2024                                                 2
+      
+       Journal of cardiovascular electrophysiology
+  2019                                           2
+  2024                                           2
+      
+       Journal of Cardiovascular Intervention
+  2019                                      0
+  2024                                      1
+      
+       Journal of cardiovascular medicine (Hagerstown, Md.)
+  2019                                                    4
+  2024                                                    7
+      
+       Journal of cardiovascular pharmacology
+  2019                                      0
+  2024                                      1
+      
+       Journal of cardiovascular pharmacology and therapeutics
+  2019                                                       1
+  2024                                                       0
+      
+       Journal of cellular physiology Journal of clinical anesthesia
+  2019                              1                              0
+  2024                              0                              1
+      
+       Journal of clinical medicine
+  2019                           13
+  2024                           17
+      
+       Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia
+  2019                                                                                               0
+  2024                                                                                               4
+      
+       Journal of clinical pharmacology
+  2019                                0
+  2024                                1
+      
+       Journal of clinical pharmacy and therapeutics
+  2019                                             1
+  2024                                             0
+      
+       Journal of Clinical Question Journal of critical care
+  2019                            0                        0
+  2024                           10                        2
+      
+       Journal of Crohn's & colitis Journal of diabetes
+  2019                            1                   0
+  2024                            1                   1
+      
+       Journal of diabetes and its complications
+  2019                                         0
+  2024                                         2
+      
+       Journal of diabetes and metabolic disorders
+  2019                                           0
+  2024                                           2
+      
+       Journal of endocrinological investigation
+  2019                                         1
+  2024                                         1
+      
+       Journal of evidence-based medicine Journal of gastric cancer
+  2019                                  1                         0
+  2024                                  0                         1
+      
+       Journal of gastrointestinal cancer
+  2019                                  0
+  2024                                  1
+      
+       Journal of global antimicrobial resistance
+  2019                                          1
+  2024                                          0
+      
+       Journal of gynecologic oncology Journal of hypertension
+  2019                               1                       0
+  2024                               0                       2
+      
+       Journal of immunotherapy (Hagerstown, Md. : 1997)
+  2019                                                 1
+  2024                                                 0
+      
+       Journal of infection and public health Journal of intensive care
+  2019                                      0                         1
+  2024                                      1                         1
+      
+       Journal of internal medicine
+  2019                            0
+  2024                            3
+      
+       Journal of laparoendoscopic & advanced surgical techniques. Part A
+  2019                                                                  1
+  2024                                                                  0
+      
+       Journal of neurointerventional surgery Journal of neurology
+  2019                                      1                    2
+  2024                                      0                    1
+      
+       Journal of neurology, neurosurgery, and psychiatry Journal of oncology
+  2019                                                  0                   1
+  2024                                                  1                   0
+      
+       Journal of perinatology : official journal of the California Perinatal Association
+  2019                                                                                  0
+  2024                                                                                  1
+      
+       Journal of personalized medicine Journal of physiotherapy
+  2019                                0                        0
+  2024                                1                        1
+      
+       Journal of stroke
+  2019                 0
+  2024                 1
+      
+       Journal of stroke and cerebrovascular diseases : the official journal of National Stroke Association
+  2019                                                                                                    1
+  2024                                                                                                    7
+      
+       Journal of surgical oncology
+  2019                            0
+  2024                            1
+      
+       Journal of the Academy of Nutrition and Dietetics
+  2019                                                 2
+  2024                                                 0
+      
+       Journal of the American Academy of Child and Adolescent Psychiatry
+  2019                                                                  1
+  2024                                                                  0
+      
+       Journal of the American College of Cardiology
+  2019                                             3
+  2024                                             9
+      
+       Journal of the American Geriatrics Society
+  2019                                          0
+  2024                                          1
+      
+       Journal of the American Heart Association
+  2019                                         8
+  2024                                         5
+      
+       Journal of the American Medical Directors Association
+  2019                                                     1
+  2024                                                     0
+      
+       Journal of the Endocrine Society
+  2019                                3
+  2024                                0
+      
+       Journal of the European Academy of Dermatology and Venereology : JEADV
+  2019                                                                      1
+  2024                                                                      1
+      
+       Journal of the National Cancer Institute
+  2019                                        0
+  2024                                        1
+      
+       Journal of the neurological sciences
+  2019                                    0
+  2024                                    2
+      
+       Journal of the Saudi Heart Association
+  2019                                      0
+  2024                                      2
+      
+       Journal of the Society for Cardiovascular Angiography & Interventions
+  2019                                                                     0
+  2024                                                                     5
+      
+       Journal of thoracic disease
+  2019                           1
+  2024                           0
+      
+       Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer
+  2019                                                                                                                 0
+  2024                                                                                                                 2
+      
+       Journal of thrombosis and haemostasis : JTH
+  2019                                           2
+  2024                                           0
+      
+       Journal of thrombosis and thrombolysis Journal of translational medicine
+  2019                                     10                                 0
+  2024                                      4                                 1
+      
+       Journal of vascular and interventional radiology : JVIR
+  2019                                                       0
+  2024                                                       1
+      
+       JRSM cardiovascular disease Kidney Cancer Lancet (London, England)
+  2019                           1             1                        3
+  2024                           0             0                        4
+      
+       Leukemia Leukemia & lymphoma Life (Basel, Switzerland) Life sciences
+  2019        1                   2                         0             1
+  2024        0                   1                         2             0
+      
+       Lipids in health and disease
+  2019                            0
+  2024                            3
+      
+       Liver international : official journal of the International Association for the Study of the Liver
+  2019                                                                                                  0
+  2024                                                                                                  1
+      
+       Lung Lupus Malaria journal Maturitas Med (New York, N.Y.)
+  2019    0     1               1         0                    0
+  2024    1     0               0         1                    1
+      
+       Medical principles and practice : international journal of the Kuwait University, Health Science Centre
+  2019                                                                                                       0
+  2024                                                                                                       1
+      
+       Medicina (Kaunas, Lithuania) Medicine medRxiv
+  2019                            0        5       1
+  2024                            1        3       4
+      
+       medRxiv : the preprint server for health sciences
+  2019                                                 0
+  2024                                                 1
+      
+       Metabolism: clinical and experimental Minerva anestesiologica
+  2019                                     0                       1
+  2024                                     5                       0
+      
+       Minerva cardiology and angiology Minerva medica Molecular autism
+  2019                                0              2                1
+  2024                                1              0                0
+      
+       Multiple sclerosis and related disorders Nature medicine
+  2019                                        2               0
+  2024                                        0               2
+      
+       Naunyn-Schmiedeberg's archives of pharmacology NEJM evidence
+  2019                                              0             0
+  2024                                              3             4
+      
+       Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association
+  2019                                                                                                                                             0
+  2024                                                                                                                                             1
+      
+       Neuro-oncology advances Neurocritical care Neurological research
+  2019                       1                  1                     0
+  2024                       0                  2                     1
+      
+       Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology
+  2019                                                                                                                                   1
+  2024                                                                                                                                   3
+      
+       Neurology Neurology and therapy Neurology Open Access Neuroradiology
+  2019         0                     0                     0              0
+  2024         3                     2                     1              8
+      
+       Neurosurgery Neurosurgical review NPJ digital medicine Nutrients
+  2019            0                    0                    0         0
+  2024            4                    8                    1         1
+      
+       Nutrition and cancer Nutrition reviews
+  2019                    1                 0
+  2024                    0                 1
+      
+       Nutrition, metabolism, and cardiovascular diseases : NMCD Obesities
+  2019                                                         2         0
+  2024                                                         0         1
+      
+       Obesity reviews : an official journal of the International Association for the Study of Obesity
+  2019                                                                                               0
+  2024                                                                                               1
+      
+       Obesity science & practice Obesity surgery
+  2019                          0               2
+  2024                          3               0
+      
+       Obstetrics & gynecology science Obstetrics and gynecology Oncoimmunology
+  2019                               0                         0              1
+  2024                               1                         1              0
+      
+       Open heart Ophthalmology and therapy Ophthalmology. Retina
+  2019          0                         0                     0
+  2024          2                         1                     1
+      
+       Orphanet journal of rare diseases Osteoarthritis and cartilage open
+  2019                                 1                                 0
+  2024                                 0                                 1
+      
+       Paediatric respiratory reviews Parkinsonism & related disorders
+  2019                              0                                0
+  2024                              2                                2
+      
+       Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology
+  2019                                                                                                                   0
+  2024                                                                                                                   1
+      
+       Pediatric pulmonology Pediatric research Pediatrics
+  2019                     1                  1          1
+  2024                     1                  2          0
+      
+       Pharmacoepidemiology and drug safety Pharmacological research
+  2019                                    1                        2
+  2024                                    0                        0
+      
+       Pharmacology research & perspectives Pharmacotherapy Platelets
+  2019                                    0               2         2
+  2024                                    2               1         0
+      
+       PLoS medicine PloS one
+  2019             0        5
+  2024             2        2
+      
+       Postepy w kardiologii interwencyjnej = Advances in interventional cardiology
+  2019                                                                            1
+  2024                                                                            0
+      
+       Pregnancy hypertension Primary care diabetes
+  2019                      0                     1
+  2024                      1                     1
+      
+       Progress in cardiovascular diseases Progress in pediatric cardiology
+  2019                                   2                                1
+  2024                                   0                                0
+      
+       Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology
+  2019                                                                                                  1
+  2024                                                                                                  2
+      
+       Renal failure Reproductive biomedicine online Research Square
+  2019             2                               2               0
+  2024             0                               0               2
+      
+       Respiratory medicine Respiratory research Resuscitation
+  2019                    0                    1             2
+  2024                    1                    0             2
+      
+       Resuscitation plus Reumatologia clinica
+  2019                  0                    1
+  2024                  1                    0
+      
+       Reviews in cardiovascular medicine
+  2019                                  3
+  2024                                  1
+      
+       Reviews in endocrine & metabolic disorders
+  2019                                          0
+  2024                                          2
+      
+       Revista Colombiana de Reumatología (English Edition)
+  2019                                                     1
+  2024                                                     0
+      
+       Revista espanola de cardiologia (English ed.)
+  2019                                             3
+  2024                                             1
+      
+       Revista panamericana de salud publica = Pan American journal of public health
+  2019                                                                             0
+  2024                                                                             1
+      
+       Rheumatology (Oxford, England) Scandinavian cardiovascular journal : SCJ
+  2019                              1                                         0
+  2024                              1                                         2
+      
+       Scandinavian journal of trauma, resuscitation and emergency medicine
+  2019                                                                    0
+  2024                                                                    1
+      
+       Scientific reports Seizure Semergen Seminars in arthritis and rheumatism
+  2019                  7       3        0                                    0
+  2024                  2       0        1                                    2
+      
+       Shock (Augusta, Ga.) Sleep Sleep medicine reviews
+  2019                    1     0                      0
+  2024                    1     1                      1
+      
+       Société Internationale d’Urologie Journal Sports (Basel, Switzerland)
+  2019                                            0                           0
+  2024                                            1                           1
+      
+       SSRN Electronic Journal Stroke Stroke (Hoboken, N.J.)
+  2019                       0      3                      0
+  2024                      14      1                      3
+      
+       Structural heart : the journal of the Heart Team Surgical endoscopy
+  2019                                                0                  1
+  2024                                                3                  0
+      
+       Surgical neurology international Systematic reviews Targeted oncology
+  2019                                0                  0                 2
+  2024                                1                  1                 0
+      
+       The American journal of cardiology
+  2019                                 26
+  2024                                 11
+      
+       The American journal of emergency medicine
+  2019                                          1
+  2024                                          3
+      
+       The American journal of gastroenterology
+  2019                                        0
+  2024                                        3
+      
+       The American journal of medicine
+  2019                                2
+  2024                                1
+      
+       The American journal of tropical medicine and hygiene
+  2019                                                     1
+  2024                                                     0
+      
+       The Annals of pharmacotherapy The British journal of dermatology
+  2019                             1                                  0
+  2024                             0                                  1
+      
+       The British journal of ophthalmology The British journal of surgery
+  2019                                    1                              0
+  2024                                    0                              1
+      
+       The Canadian journal of cardiology
+  2019                                  3
+  2024                                  3
+      
+       The Canadian journal of neurological sciences. Le journal canadien des sciences neurologiques
+  2019                                                                                             0
+  2024                                                                                             3
+      
+       The clinical respiratory journal
+  2019                                0
+  2024                                1
+      
+       The Cochrane database of systematic reviews
+  2019                                           6
+  2024                                           8
+      
+       The European respiratory journal The French journal of urology
+  2019                                1                             0
+  2024                                0                             1
+      
+       The journal of allergy and clinical immunology. In practice
+  2019                                                           1
+  2024                                                           0
+      
+       The Journal of antimicrobial chemotherapy
+  2019                                         0
+  2024                                         1
+      
+       The Journal of bone and joint surgery. American volume
+  2019                                                      1
+  2024                                                      0
+      
+       The Journal of clinical endocrinology and metabolism
+  2019                                                    2
+  2024                                                    0
+      
+       The Journal of dermatological treatment
+  2019                                       2
+  2024                                       0
+      
+       The Journal of international medical research
+  2019                                             0
+  2024                                             1
+      
+       The journal of obstetrics and gynaecology research
+  2019                                                  0
+  2024                                                  1
+      
+       The Journal of thoracic and cardiovascular surgery
+  2019                                                  1
+  2024                                                  0
+      
+       The lancet. Diabetes & endocrinology The Lancet. Infectious diseases
+  2019                                    3                               0
+  2024                                    2                               1
+      
+       The Lancet. Neurology The Lancet. Oncology
+  2019                     1                    1
+  2024                     0                    0
+      
+       The Lancet. Respiratory medicine The neuroradiology journal
+  2019                                0                          0
+  2024                                1                          2
+      
+       The oncologist Therapeutic advances in gastroenterology
+  2019              0                                        0
+  2024              1                                        1
+      
+       Therapeutic advances in hematology
+  2019                                  0
+  2024                                  2
+      
+       Therapeutic advances in medical oncology Therapeutic advances in urology
+  2019                                        3                               0
+  2024                                        5                               1
+      
+       Thrombosis and haemostasis Thrombosis research
+  2019                          0                   3
+  2024                          1                   0
+      
+       TouchREVIEWS in endocrinology Translational lung cancer research
+  2019                             0                                  2
+  2024                             1                                  1
+      
+       Translational stroke research Trends in cardiovascular medicine
+  2019                             0                                 0
+  2024                             1                                 1
+      
+       Updates in surgery Urologic oncology World journal of cardiology
+  2019                  1                 0                           0
+  2024                  0                 4                           1
+      
+       World journal of gastrointestinal oncology World journal of surgery
+  2019                                          1                        1
+  2024                                          0                        0
+      
+       World journal of surgical oncology World neurosurgery
+  2019                                  2                  1
+  2024                                  0                  0
+      
+       Zeitschrift fur Rheumatologie
+  2019                             3
+  2024                             0
+      
+       Zhongguo dang dai er ke za zhi = Chinese journal of contemporary pediatrics
+  2019                                                                           1
+  2024                                                                           0 
+done 
