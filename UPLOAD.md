@@ -1,6 +1,6 @@
 # Upload to GitHub
 
-The repository contents are ready. Replace `<user>` and `<repo>` with the GitHub account and repository name.
+The repository is published at https://github.com/yanshu411524/high-profile-trials-sr-uptake.
 
 ```bash
 cd "BMC Medical Research Methodology/GitHub_data_code"
@@ -8,7 +8,7 @@ git init
 git add .
 git commit -m "Data and code for the trial-uptake meta-epidemiological study"
 git branch -M main
-git remote add origin https://github.com/<user>/<repo>.git
+git remote add origin https://github.com/yanshu411524/high-profile-trials-sr-uptake.git
 git push -u origin main
 ```
 
