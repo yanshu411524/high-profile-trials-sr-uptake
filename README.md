@@ -69,6 +69,7 @@ The re-verification covered only the 56 pairs that remained unresolved after the
 - `18_统计分析.R`, `18b_敏感性统计.R`, `18c_调整模型.R`, `18d_补充估计.R`: the original analysis.
 - `18_统计分析_锁定后.R`, `18b_敏感性统计_锁定后.R`, `18c_调整模型_锁定后.R`, `18d_补充估计_锁定后.R`: the final locked analysis.
 - `make_figures.py` (+ `arrows.py`): Figures 1 to 5.
+- `make_supp_figure_journal.py`: Supplementary Figure S1, the publishing-journal distribution of the eligible reviews.
 - `汇总锁定.py`: builds the lock result from the review workbooks.
 
 ### `outputs/`
